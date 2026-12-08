@@ -17,10 +17,10 @@ const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : n
     </p>
   </div>
   <figure class="feature">
-    <a href={hero.image.href}>
+    <a href={hero.image.href} aria-label={img ? undefined : hero.image.alt}>
       {img
         ? <img src={img.src} alt={img.alt} width={img.width} height={img.height} fetchpriority="high" decoding="async" />
-        : <span class="frame" role="img" aria-label={hero.image.alt}></span>}
+        : <span class="frame"></span>}
     </a>
     <figcaption>{hero.image.caption}</figcaption>
   </figure>
