@@ -3,7 +3,6 @@
 // All copy lives in src/content/home.json.
 import Base from '../layouts/Base.astro';
 import home from '../content/home.json';
-import Intro from '../components/home/Intro.astro';
 import Hero from '../components/home/Hero.astro';
 import ContactSheet from '../components/home/ContactSheet.astro';
 import WhatWeDo from '../components/home/WhatWeDo.astro';
@@ -11,8 +10,7 @@ import WhoWeWorkWith from '../components/home/WhoWeWorkWith.astro';
 import ThinkAbout from '../components/home/ThinkAbout.astro';
 import Closing from '../components/home/Closing.astro';
 ---
-<Base title={home.seo.title} description={home.seo.description}>
-  <Intro />
+<Base title={home.seo.title} description={home.seo.description} splash>
   <Hero />
   <ContactSheet />
   <WhatWeDo />

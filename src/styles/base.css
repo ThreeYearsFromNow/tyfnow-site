@@ -46,3 +46,5 @@ img, video { max-width: 100%; height: auto; display: block; }
 .statement { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-statement); line-height: 1.35; }
 .muted { color: var(--grey); }
 .measure { max-width: 760px; margin: 0; }
+html.splash-on { overflow: hidden; }
+main:focus { outline: none; }

@@ -4,18 +4,19 @@
     "description": "Three Years From Now is a design-based growth studio. We connect every place customers find you. Different scenes, different platforms, the same story."
   },
   "intro": {
-    "name": "THREE YEARS FROM NOW",
-    "lead": "What will be your",
-    "words": [
-      "business",
-      "brand",
-      "story"
+    "name": "Three years from now",
+    "lines": [
+      "How will your business [run]?",
+      "How will your brand be [seen]?",
+      "What story will you be [proud] to tell?"
     ],
     "skipLabel": "Skip intro",
     "enter": {
-      "label": "Enter the site",
-      "href": "#hero"
-    }
+      "label": "Enter the site"
+    },
+    "footerLeft": "A design-based growth studio",
+    "footerRight": "threeyearsfromnow.com",
+    "_note": "Square brackets mark the highlighted word in each line."
   },
   "hero": {
     "headline": "Operate like a business. Show up like a",

@@ -1,0 +1,55 @@
+---
+// Splash screen before the homepage (Sherry, 8 Dec 2026). Covers the screen
+// on arrival at /, types the name, then three questions in turn (inside: how
+// the business runs; outside: how the brand is seen; the story), and rests on
+// the last. /splash.js runs the typing; it skips the splash when the visitor
+// came from another page of this site. Without script, /nojs.css hides it.
+// Reduced motion shows the last frame. Same URL as the homepage, so search
+// engines read the homepage underneath.
+import home from '../content/home.json';
+const { intro, hero } = home;
+const plain = (l: string) => l.replace(/[\[\]]/g, '');
+const parts = (l: string) => { const m = l.match(/^(.*)\[(.*)\](.*)$/); return m ? [m[1], m[2], m[3]] : [l, '', '']; };
+const [pre, hl, post] = parts(intro.lines[intro.lines.length - 1]);
+---
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-label="Introduction" data-lines={JSON.stringify(intro.lines)}>
+  <div class="bar">
+    <span class="mark" aria-hidden="true">TYF<span class="hl">NOW</span></span>
+    <button type="button" class="link" data-enter>{intro.skipLabel}</button>
+  </div>
+  <div class="stage">
+    <div class="type">
+      <p class="name"><span data-name>{intro.name}</span><span class="cur" data-cur1 aria-hidden="true"></span></p>
+      <p class="q" aria-live="off"><span class="visually-hidden">{intro.lines.map(plain).join(' ')}</span><span aria-hidden="true"><span data-q>{pre}<span class="hl">{hl}</span>{post}</span><span class="cur" data-cur2></span></span></p>
+    </div>
+    <div class="actions" data-actions>
+      <a class="btn" href={hero.primary.href}>{hero.primary.label}</a>
+      <button type="button" class="link" data-enter>{intro.enter.label}</button>
+    </div>
+  </div>
+  <div class="foot"><span>{intro.footerLeft}</span><span>{intro.footerRight}</span></div>
+</div>
+<style>
+  .splash {
+    position: fixed; inset: 0; z-index: 100; background: #0a0a0a; color: var(--paper);
+    display: flex; flex-direction: column; overflow: auto;
+  }
+  .splash:focus { outline: none; }
+  :global(html.no-splash) .splash, .splash[hidden] { display: none; }
+  .bar, .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px var(--gutter); }
+  .mark { font-family: var(--font-mono); font-weight: 500; font-size: 20px; }
+  .mark .hl { padding: 2px 5px; }
+  .link { background: none; border: 0; color: var(--paper); font: inherit; font-size: var(--size-small); padding: 12px 0; text-decoration: underline; cursor: pointer; }
+  .link:hover { color: var(--grey); }
+  .stage { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 48px; padding: 40px var(--gutter) 64px; }
+  .type { font-family: var(--font-mono); font-size: clamp(26px, 5.2vw, 58px); line-height: 1.3; width: min(100%, 24ch); margin: 0 auto; }
+  .name { margin: 0; font-weight: 700; text-transform: uppercase; min-height: 1.3em; }
+  .q { margin: 0.7em 0 0; font-size: max(0.5em, 17px); font-weight: 500; min-height: 2.6em; }
+  .q :global(.hl) { padding: 0 0.18em; }
+  .cur { display: inline-block; width: 0.55ch; height: 1.05em; margin-left: 0.12ch; vertical-align: -0.15em; background: var(--paper); visibility: hidden; }
+  .cur.on { visibility: visible; animation: blink 1s steps(1, end) infinite; }
+  .actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 28px; transition: opacity 0.5s, transform 0.5s; }
+  .actions.wait { opacity: 0; transform: translateY(8px); }
+  .foot { font-size: var(--size-label); color: var(--grey); flex-wrap: wrap; }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+</style>

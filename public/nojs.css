@@ -1,0 +1,2 @@
+/* Without script the splash cannot be dismissed, so it is not shown. */
+#splash { display: none !important; }
