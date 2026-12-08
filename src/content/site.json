@@ -1,0 +1,38 @@
+{
+  "name": "Three Years From Now",
+  "shortName": "TYFNOW",
+  "url": "https://www.threeyearsfromnow.com",
+  "launched": false,
+  "language": "en-GB",
+  "defaultDescription": "Three Years From Now is a design-based growth studio. We connect every place customers find you. Different scenes, different platforms, the same story.",
+  "email": "team@threeyearsfromnow.com",
+  "company": {
+    "legalName": "Three Years From Now Ltd",
+    "number": "17013338",
+    "registeredIn": "England and Wales",
+    "address": {
+      "street": "259 Sheepcot Lane",
+      "town": "Watford",
+      "region": "England",
+      "postcode": "WD25 7DJ",
+      "country": "GB"
+    },
+    "ico": "ZC189177"
+  },
+  "social": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/company/three-years-from-now/" },
+    { "label": "Instagram", "url": "https://www.instagram.com/three.years.from.now/" }
+  ],
+  "nav": [
+    { "label": "Work", "href": "/work" },
+    { "label": "Services", "href": "/services" },
+    { "label": "About", "href": "/about-us" },
+    { "label": "Contact", "href": "/contact-us" }
+  ],
+  "navButton": { "label": "Get in touch", "href": "/contact-us" },
+  "footerLinks": [
+    { "label": "Privacy policy", "href": "/privacy-policy" },
+    { "label": "Cookies", "href": "/cookies" },
+    { "label": "Terms", "href": "/terms-conditions" }
+  ]
+}

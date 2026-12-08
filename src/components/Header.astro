@@ -1,0 +1,26 @@
+---
+import site from '../content/site.json';
+const path = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="container bar">
+    <a href="/" class="logo" aria-label={`${site.name}, home`}>TYF<span class="hl">NOW</span></a>
+    <nav aria-label="Main">
+      <ul>
+        {site.nav.map((item) => (
+          <li><a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>{item.label}</a></li>
+        ))}
+      </ul>
+      <a class="btn" href={site.navButton.href}>{site.navButton.label}</a>
+    </nav>
+  </div>
+</header>
+<style>
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-block: 22px; }
+  .logo { font-family: var(--font-mono); font-weight: 500; font-size: 20px; text-decoration: none; }
+  .logo .hl { padding: 2px 5px; }
+  nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; }
+  ul { display: flex; flex-wrap: wrap; gap: 8px 28px; list-style: none; margin: 0; padding: 0; }
+  ul a { font-size: var(--size-small); text-decoration: none; padding: 12px 0; display: inline-block; }
+  ul a[aria-current='page'] { text-decoration: underline; text-decoration-color: var(--yellow); text-underline-offset: 6px; }
+</style>

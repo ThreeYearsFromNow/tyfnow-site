@@ -1,0 +1,22 @@
+name: Weekly live check
+
+# Fetches the live site and reports. It never changes anything.
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Check live pages, headers, robots, sitemap, structured data
+        run: node scripts/live-check.mjs

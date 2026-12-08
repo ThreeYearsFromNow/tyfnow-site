@@ -1,0 +1,15 @@
+# Log
+
+Newest first. Rough hours per stage.
+
+## 2026-12-08 · Stage 1 · foundation (about 1.5 h)
+- Replaced the October static site with an Astro 7 scaffold on branch `stage-1-foundation`. Old site kept on branch `archive/static-site-2026-10`.
+- Added CLAUDE.md, BUILD-PLAN.md, this log.
+- Headers, redirects and Cloudflare config as files. Strict CSP with no inline code. Previews and pre-launch builds are noindex three ways (meta, robots.txt, X-Robots-Tag).
+- Site facts and locked homepage copy as JSON. Placeholder homepage shows the hero only.
+- CI: audit, build, tests, link check, header and redirect check on a local Cloudflare server, pa11y (WCAG 2.1 AA), Lighthouse mobile budget, secret scan. Dependabot weekly; weekly live check.
+- Checked locally: build, 22 tests, links, headers and redirects, pa11y 0 errors, Lighthouse budget met (SEO is only a warning on noindex builds).
+
+## 2026-12-08 · Stage 0 · discovery (about 1 h)
+- Crawled the Squarespace site (41 sitemap URLs), recorded DNS and mail, checked free tiers, wrote the plan.
+- Decisions from Sherry: reuse this repo; no American Express; no named contractors; orphan pages 301 to /work; PMKS is one client; PostHog EU after consent; legal pages rebuilt.

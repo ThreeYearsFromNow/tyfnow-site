@@ -1,0 +1,18 @@
+{
+  // Cloudflare Workers, static assets only (Stage 1). The contact form Worker
+  // is added in a later stage. Headers and redirects live in public/_headers
+  // and public/_redirects, never in the dashboard.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tyfnow-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "drop-trailing-slash"
+  },
+  // Preview link on every pull request. Previews are kept out of search by
+  // noindex (see scripts/finalise-build.mjs).
+  "preview_urls": true,
+  "workers_dev": true,
+  "observability": { "enabled": false }
+}

@@ -1,0 +1,15 @@
+# Old Squarespace URLs that change. 301 = permanent. First match wins.
+# Every URL not listed here keeps its old address.
+/home                     /                       301
+/home-1                   /                       301
+/contact                  /contact-us             301
+/portfolio/tt             /work/todaytixgroup     301
+/portfolio                /work                   301
+/portfolio/*              /work                   301
+/blog/category/*          /blog                   301
+/work/amex                /work                   301
+/work/amexbusinessopen    /work                   301
+/siemens                  /work/siemens           301
+/channel-five             /work                   301
+/london-theatre-week      /work                   301
+/apprentice-branding      /work                   301

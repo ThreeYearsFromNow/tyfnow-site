@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import errors from '../content/errors.json';
+const p = errors.notFound;
+---
+<Base title={p.title} description={p.description}>
+  <section class="container nf">
+    <h1>{p.heading}</h1>
+    <p>{p.text}</p>
+    <ul>{p.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+  </section>
+</Base>
+<style>
+  .nf { padding-block: 96px; }
+  h1 { font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); margin: 0 0 16px; }
+  ul { display: flex; gap: 24px; list-style: none; padding: 0; }
+</style>
