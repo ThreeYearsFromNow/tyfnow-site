@@ -20,3 +20,4 @@ Newest first. Rough hours per stage.
 - 8 Dec 2026, Stage 2 feedback round 3: business is highlighted too, "Let's build something epic" is typed as the closing line, and Enter the site is the only button. Version B of the splash (stacked lines) is at /?splash=b for comparison.
 - 8 Dec 2026, Stage 2: version A of the splash chosen and version B removed. The closing line is now "Let's make it epic".
 - 8 Dec 2026: Netlify removed by Sherry (projects deleted, GitHub app uninstalled). Cloudflare Workers Builds is the only deploy path.
+- 8 Dec 2026: homepage tweaks. Removed Get in touch from the nav and moved the links right. Hero line 2 now reads "We'll turn it into a brand." and the second link reads "See others' stories".
