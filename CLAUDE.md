@@ -26,4 +26,4 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 - 8 Dec 2026: on the splash, "How will your" stays on screen. Only the end retypes: business run, then brand be seen, then story felt.
 - 8 Dec 2026: the homepage hero has its first sentence on line 1 and its second on line 2, with a video on the right.
 - 8 Dec 2026: "What we've made" on the homepage is one row of three. The Work page shows the rest.
-- 8 Dec 2026: the splash highlights business, brand and story in turn. The last typed line is "Let's make it epic". The only button is "Enter the site", which takes you into the site. Version A (one line retyping) was chosen over stacked lines.
+- 8 Dec 2026: the splash highlights business, brand and story in turn. The last typed line is "Make it epic". The only button is "Enter the site", which takes you into the site. Version A (one line retyping) was chosen over stacked lines.
