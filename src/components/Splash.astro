@@ -12,7 +12,7 @@ const plain = (l: string) => l.replace(/[\[\]]/g, '');
 const parts = (l: string) => { const m = l.match(/^(.*)\[(.*)\](.*)$/); return m ? [m[1], m[2], m[3]] : [l, '', '']; };
 const [pre, hl, post] = parts(intro.lines[intro.lines.length - 1]);
 ---
-<div class="splash" id="splash" role="dialog" aria-modal="true" aria-label="Introduction" data-lines={JSON.stringify(intro.lines)}>
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-label="Introduction" data-lines={JSON.stringify(intro.lines)} data-prefix={intro.prefix}>
   <div class="bar">
     <span class="mark" aria-hidden="true">TYF<span class="hl">NOW</span></span>
     <button type="button" class="link" data-enter>{intro.skipLabel}</button>

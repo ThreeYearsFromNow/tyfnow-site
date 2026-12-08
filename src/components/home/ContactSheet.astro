@@ -20,15 +20,17 @@ const pad = (n: number) => String(n).padStart(2, '0');
       </li>
     ))}
   </ul>
-  <p class="measure muted">{made.note}</p>
+  <p class="more"><a href={made.more.href}>{made.more.label}</a></p>
 </section>
 <style>
-  .sheet { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; }
+  .sheet { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px 24px; }
   a { display: flex; flex-direction: column; gap: 8px; text-decoration: none; }
   .frame { position: relative; aspect-ratio: 4 / 3; background: var(--ink-placeholder); display: block; }
   a:hover .frame { outline: 1px solid var(--grey); }
   .num { position: absolute; left: 12px; top: 10px; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-label); color: var(--grey); }
   .meta { display: flex; justify-content: space-between; gap: 12px; font-family: var(--font-mono); font-weight: 500; font-size: 14px; }
   .tag.hl { padding: 1px 6px; }
+  .more { margin: 0; }
+  .more a { display: inline; font-size: var(--size-small); text-decoration: underline; }
   a:hover .name { text-decoration: underline; text-underline-offset: 4px; }
 </style>

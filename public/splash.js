@@ -18,6 +18,7 @@
     var c2 = el.querySelector('[data-cur2]');
     var actions = el.querySelector('[data-actions]');
     var lines = JSON.parse(el.getAttribute('data-lines'));
+    var keep = (el.getAttribute('data-prefix') || '').length; // stays on screen between lines
     var name = nameEl.textContent;
     // A line like "How will your business [run]?" types with "run" highlighted.
     function show(line, n) {
@@ -56,12 +57,13 @@
     at(t, function () { c1.classList.remove('on'); c2.classList.add('on'); });
     lines.forEach(function (line, idx) {
       var L = len(line);
-      for (var i = 1; i <= L; i++) (function (n) { at(t + n * TYPE, function () { show(line, n); }); })(i);
-      t += L * TYPE;
+      var from = idx === 0 ? 0 : keep;
+      for (var i = from + 1; i <= L; i++) (function (n, k) { at(t + k * TYPE, function () { show(line, n); }); })(i, i - from);
+      t += (L - from) * TYPE;
       if (idx < lines.length - 1) {
         t += HOLD;
-        for (var j = L - 1; j >= 0; j--) (function (n, k) { at(t + k * DEL, function () { show(line, n); }); })(j, L - j);
-        t += L * DEL + 300;
+        for (var j = L - 1; j >= keep; j--) (function (n, k) { at(t + k * DEL, function () { show(line, n); }); })(j, L - j);
+        t += (L - keep) * DEL + 300;
       }
     });
     at(t + 500, function () { actions.classList.remove('wait'); });

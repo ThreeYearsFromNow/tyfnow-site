@@ -6,9 +6,9 @@
   "intro": {
     "name": "Three years from now",
     "lines": [
-      "How will your business [run]?",
-      "How will your brand be [seen]?",
-      "What story will you be [proud] to tell?"
+      "How will your business run?",
+      "How will your [brand] be seen?",
+      "How will your [story] be felt?"
     ],
     "skipLabel": "Skip intro",
     "enter": {
@@ -16,10 +16,11 @@
     },
     "footerLeft": "A design-based growth studio",
     "footerRight": "threeyearsfromnow.com",
-    "_note": "Square brackets mark the highlighted word in each line."
+    "_note": "Square brackets mark the highlighted word. Every line starts with the prefix, which stays on screen; only the rest retypes.",
+    "prefix": "How will your "
   },
   "hero": {
-    "headline": "You run the business. We make it show up like a",
+    "headline": "You run the business.",
     "highlight": "brand",
     "subline": "Three Years From Now is a design-based growth studio. We connect every place customers find you. Different scenes, different platforms, the same story.",
     "primary": {
@@ -30,7 +31,9 @@
       "label": "See the work",
       "href": "/work"
     },
-    "video": null
+    "video": null,
+    "line2": "We make it show up like a",
+    "end": "."
   },
   "made": {
     "label": "What we've made",
@@ -49,34 +52,12 @@
         "name": "Conference Badges",
         "slug": "conference-badges",
         "group": "tyfnow"
-      },
-      {
-        "name": "NESO",
-        "slug": "neso",
-        "group": "tyfnow"
-      },
-      {
-        "name": "Sporthopod",
-        "slug": "sporthopod",
-        "group": "tyfnow"
-      },
-      {
-        "name": "TodayTix",
-        "slug": "todaytixgroup",
-        "group": "before"
-      },
-      {
-        "name": "IKEA",
-        "slug": "spacesolutionsikea",
-        "group": "before"
-      },
-      {
-        "name": "Huawei",
-        "slug": "huawei",
-        "group": "before"
       }
     ],
-    "note": "PMKS, The Badge Scanner, Conference Badges, NESO and Sporthopod are Three Years From Now work. TodayTix, IKEA and Huawei: before TYFNOW, the work that built it, led by founder Sherry Malik."
+    "more": {
+      "label": "See all the work",
+      "href": "/work"
+    }
   },
   "whatWeDo": {
     "label": "What we do",
