@@ -1,0 +1,24 @@
+---
+// Stage 1 placeholder: hero only, all copy from src/content/home.json.
+// Stage 2 builds the full locked homepage (intro, contact sheet, sections).
+import Base from '../layouts/Base.astro';
+import home from '../content/home.json';
+const { hero } = home;
+---
+<Base title={home.seo.title} description={home.seo.description}>
+  <section class="container hero">
+    <h1>{hero.headline} <span class="hl">{hero.highlight}</span></h1>
+    <p class="sub">{hero.subline}</p>
+    <p class="actions">
+      <a class="btn" href={hero.primary.href}>{hero.primary.label}</a>
+      <a href={hero.secondary.href}>{hero.secondary.label}</a>
+    </p>
+  </section>
+</Base>
+<style>
+  .hero { padding-block: 72px 88px; display: flex; flex-direction: column; gap: 26px; align-items: flex-start; }
+  h1 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.25; max-width: 22ch; }
+  .sub { margin: 0; color: var(--grey); max-width: 60ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; margin: 0; }
+  .actions a:not(.btn) { font-size: var(--size-small); padding: 12px 0; }
+</style>

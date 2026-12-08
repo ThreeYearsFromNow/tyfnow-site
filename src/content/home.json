@@ -1,0 +1,62 @@
+{
+  "seo": {
+    "title": "Three Years From Now | Design-based growth studio",
+    "description": "Three Years From Now is a design-based growth studio. We connect every place customers find you. Different scenes, different platforms, the same story."
+  },
+  "intro": {
+    "name": "THREE YEARS FROM NOW",
+    "lead": "What will be your",
+    "words": ["business", "brand", "story"],
+    "skipLabel": "Skip intro"
+  },
+  "hero": {
+    "headline": "Operate like a business. Show up like a",
+    "highlight": "brand",
+    "subline": "Three Years From Now is a design-based growth studio. We connect every place customers find you. Different scenes, different platforms, the same story.",
+    "primary": { "label": "Let's build something epic", "href": "/contact-us" },
+    "secondary": { "label": "See the work", "href": "/work" }
+  },
+  "made": {
+    "label": "What we've made",
+    "tiles": [
+      { "name": "PMKS", "slug": "pmks", "group": "tyfnow" },
+      { "name": "The Badge Scanner", "slug": "the-badge-scanner", "group": "tyfnow" },
+      { "name": "Conference Badges", "slug": "conference-badges", "group": "tyfnow" },
+      { "name": "NESO", "slug": "neso", "group": "tyfnow" },
+      { "name": "Sporthopod", "slug": "sporthopod", "group": "tyfnow" },
+      { "name": "TodayTix", "slug": "todaytixgroup", "group": "before" },
+      { "name": "IKEA", "slug": "spacesolutionsikea", "group": "before" },
+      { "name": "Huawei", "slug": "huawei", "group": "before" }
+    ],
+    "note": "PMKS, The Badge Scanner, Conference Badges, NESO and Sporthopod are Three Years From Now work. TodayTix, IKEA and Huawei: before TYFNOW, the work that built it, led by founder Sherry Malik."
+  },
+  "whatWeDo": {
+    "label": "What we do",
+    "items": [
+      { "title": "The business", "text": "The engine. Leads, traffic and sales." },
+      { "title": "The brand", "text": "The feeling. How you turn up, what people expect, what they say afterwards." },
+      { "title": "Where they", "highlight": "meet", "text": "We connect the two, so the brand people feel is the one that brings the leads in." }
+    ]
+  },
+  "whoWeWorkWith": {
+    "label": "Who we work with",
+    "cards": [
+      { "title": "Business owner", "text": "You're in the right place if you're running a £250k–£2.5m business and finding less and less time to work on it." },
+      { "title": "Certified coach", "text": "Or if you're a high-impact certified coach whose calendar is full, but whose clients' results need a boost." }
+    ],
+    "line": "Either way, marketing is the thing that keeps slipping down the list.",
+    "signoff": { "text": "A business is how it runs. A brand is how it", "highlight": "feels" }
+  },
+  "thinkAbout": {
+    "label": "What we think about",
+    "before": "If a stranger saw your website before they met you, would they expect the business you",
+    "highlight": "actually run",
+    "after": "?"
+  },
+  "closing": {
+    "heading": "Let's build something",
+    "highlight": "epic",
+    "text": "An honest assessment. No hard sell. No long discovery call.",
+    "button": { "label": "Tell us what's not working", "href": "/contact-us" }
+  }
+}

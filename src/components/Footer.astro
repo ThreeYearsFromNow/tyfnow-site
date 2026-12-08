@@ -1,0 +1,20 @@
+---
+import site from '../content/site.json';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container row">
+    <p>© {year} {site.company.legalName} · Company number {site.company.number}</p>
+    <ul>
+      {site.footerLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+      {site.social.map((s) => <li><a href={s.url} rel="noopener">{s.label}</a></li>)}
+    </ul>
+  </div>
+</footer>
+<style>
+  .site-footer { color: var(--grey); font-size: 14px; }
+  .row { border-top: 1px solid var(--rule); padding-block: 36px 44px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; align-items: center; }
+  p { margin: 0; }
+  ul { display: flex; flex-wrap: wrap; gap: 8px 24px; list-style: none; margin: 0; padding: 0; }
+  a { display: inline-block; padding: 12px 0; }
+</style>

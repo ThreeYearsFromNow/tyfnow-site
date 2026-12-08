@@ -1,0 +1,13 @@
+{
+  "notFound": {
+    "title": "Page not found | Three Years From Now",
+    "description": "This page has moved or never existed. Find the work, the studio and how to reach Three Years From Now from here.",
+    "heading": "This page has moved, or never existed",
+    "text": "The work, the studio and how to reach us are all one click away.",
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "Work", "href": "/work" },
+      { "label": "Contact", "href": "/contact-us" }
+    ]
+  }
+}

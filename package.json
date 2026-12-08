@@ -1,0 +1,46 @@
+{
+  "name": "tyfnow-website",
+  "version": "0.1.0",
+  "description": "Three Years From Now website: Astro static site on Cloudflare Workers",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/finalise-build.mjs",
+    "preview": "wrangler dev --port 8787",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "check:links": "node scripts/check-links.mjs",
+    "check:headers": "node scripts/check-headers.mjs http://localhost:8787",
+    "check:a11y": "pa11y-ci --config .pa11yci.json",
+    "check:lighthouse": "lhci autorun",
+    "audit:deps": "npm audit --omit=dev --audit-level=high"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThreeYearsFromNow/tyfnow-site.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/ThreeYearsFromNow/tyfnow-site/issues"
+  },
+  "homepage": "https://github.com/ThreeYearsFromNow/tyfnow-site#readme",
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@lhci/cli": "^0.16.1",
+    "linkinator": "^8.1.0",
+    "pa11y-ci": "^5.0.0",
+    "wrangler": "^4.171.1"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
+}
