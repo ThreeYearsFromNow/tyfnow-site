@@ -14,3 +14,4 @@ Newest first. Rough hours per stage.
 - Crawled the Squarespace site (41 sitemap URLs), recorded DNS and mail, checked free tiers, wrote the plan.
 - Decisions from Sherry: reuse this repo; no American Express; no named contractors; orphan pages 301 to /work; PMKS is one client; PostHog EU after consent; legal pages rebuilt.
 - 8 Dec 2026: preview build check (Cloudflare Workers Builds).
+- 8 Dec 2026: preview build re-check after GitHub app access.
