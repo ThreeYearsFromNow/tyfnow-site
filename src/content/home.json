@@ -34,7 +34,15 @@
     },
     "video": null,
     "line2": "We'll turn it into a",
-    "end": "."
+    "end": ".",
+    "image": {
+      "src": "/images/home/conference-badges-before-after.webp",
+      "alt": "Conference Badges: event badges before and after the redesign",
+      "href": "/work/conference-badges",
+      "width": 2400,
+      "height": 1125,
+      "caption": "Conference Badges, before and after"
+    }
   },
   "made": {
     "label": "What we've made",

@@ -30,3 +30,5 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 - 8 Dec 2026: the splash holds each question for 1 second before deleting it (was 2 seconds).
 - 8 Dec 2026: no "Get in touch" button in the nav; the nav links sit on the right. Hero line 2 is "We'll turn it into a brand." The hero's second link reads "See others' stories".
 - 8 Dec 2026: the TYF NOW logo loops, in the header and on the splash: the cursor blinks, then NOW deletes and retypes, as on the live site.
+- 8 Dec 2026: the hero is centred and large (up to 56px), with the Conference Badges before-and-after image full width under it, as on the live homepage. Sizes follow the live site: 1214px content width, bigger type and grid, header logo at the live size.
+- 8 Dec 2026: the splash logo is still. Only the header logo on the site moves.

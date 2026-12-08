@@ -22,3 +22,4 @@ Newest first. Rough hours per stage.
 - 8 Dec 2026: Netlify removed by Sherry (projects deleted, GitHub app uninstalled). Cloudflare Workers Builds is the only deploy path.
 - 8 Dec 2026: homepage tweaks. Removed Get in touch from the nav and moved the links right. Hero line 2 now reads "We'll turn it into a brand." and the second link reads "See others' stories".
 - 8 Dec 2026: the logo loops, in the header and on the splash: blinking cursor, then NOW deletes and retypes every 6 seconds.
+- 8 Dec 2026: homepage brought up to the live site's scale. Content width 1214px (was 1120), hero h1 up to 56px, two lines, centred, with the Conference Badges before-and-after image full width under it (replaces the showreel frame; it links to the case study). Body text 18px, work tiles 436:384 like the live grid, header logo 32px type. The splash logo is now still; only the header logo moves. Roughly 0.5h.

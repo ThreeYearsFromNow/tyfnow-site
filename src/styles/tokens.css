@@ -13,14 +13,14 @@
   --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
   --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
 
-  --size-body: 17px;
-  --size-small: 15px;
+  --size-body: 18px;
+  --size-small: 16px;
   --size-label: 13px;
-  --size-h1: clamp(24px, 3vw, 38px);
+  --size-h1: clamp(30px, 4.2vw, 56px);
   --size-statement: clamp(20px, 2.4vw, 30px);
   --size-closing: clamp(26px, 3.6vw, 46px);
 
-  --container: 1120px;
+  --container: 1278px;      /* 1214px of content, as on the live site */
   --gutter: 32px;
   --section-pad: 72px;
 }
