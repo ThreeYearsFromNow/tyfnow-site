@@ -1,0 +1,58 @@
+---
+// Typed intro v2 (landing chat, 8 Dec 2026). Opens the homepage, plays once and
+// rests on "story". Styles only, no script. Timings follow the 13-second
+// once-only version: name 0.5–2.5s, lead 3.0–4.2s, business typed then
+// deleted, brand typed then deleted, story typed, button fades in at 12.6s.
+// The keyframe widths match the word lengths (8, 5, 5 characters): change
+// both together. Reduced motion shows the last frame.
+import home from '../../content/home.json';
+const { intro, hero } = home;
+const [w0, w1, w2] = intro.words;
+---
+<section class="intro" aria-label="Introduction">
+  <a class="skip" href={intro.enter.href}>{intro.skipLabel}</a>
+  <div class="stage">
+    <p class="line line1"><span class="visually-hidden">{intro.name}</span><span class="clip a name" aria-hidden="true">{intro.name}</span><span class="cur a c1" aria-hidden="true"><i></i></span></p>
+    <p class="line line2"><span class="visually-hidden">{intro.lead} {w0}, your {w1}, your {w2}</span><span aria-hidden="true"><span class="clip a lead">{intro.lead} </span><span class="clip a w0"><span class="word">{w0}</span></span><span class="clip a w1"><span class="word">{w1}</span></span><span class="clip a w2"><span class="word">{w2}</span></span><span class="cur a c2"><i></i></span></span></p>
+  </div>
+  <div class="actions a">
+    <a class="btn" href={hero.primary.href}>{hero.primary.label}</a>
+    <a class="enter" href={intro.enter.href}>{intro.enter.label}</a>
+  </div>
+</section>
+<style>
+  .intro {
+    position: relative; background: #0a0a0a; color: var(--paper);
+    min-height: max(480px, calc(100svh - 92px));
+    display: flex; flex-direction: column; justify-content: center; gap: 48px;
+    padding: 72px var(--gutter) 64px; container-type: inline-size;
+  }
+  .skip { position: absolute; top: 8px; right: var(--gutter); font-size: var(--size-small); padding: 12px 0; }
+  .stage { font-family: var(--font-mono); font-size: clamp(20px, 6cqw, 58px); line-height: 1.3; width: 22ch; max-width: 100%; margin: 0 auto; }
+  .line { margin: 0; white-space: nowrap; height: 1.3em; }
+  .line1 { font-weight: 700; text-transform: uppercase; }
+  .line2 { font-size: max(0.5em, 15px); font-weight: 500; margin-top: 0.7em; }
+  .clip { display: inline-block; overflow: hidden; white-space: pre; vertical-align: top; }
+  .word { display: inline-block; background: var(--yellow); color: var(--black); padding: 0 0.18em; }
+  .cur { display: inline-block; vertical-align: top; opacity: 0; }
+  .cur i { display: inline-block; width: 0.55ch; height: 1.05em; margin: 0.12em 0 0 0.12ch; background: var(--paper); animation: blink 1s steps(1, end) infinite; }
+  .actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 28px; }
+  .enter { font-size: var(--size-small); padding: 12px 0; }
+
+  /* Final frame (also what reduced motion shows). */
+  .name { width: 20ch; } .lead { width: 18ch; } .w0, .w1 { width: 0; } .w2 { width: calc(5ch + 0.36em); }
+
+  .a { animation-duration: 13s; animation-iteration-count: 1; animation-timing-function: linear; animation-fill-mode: both; }
+  .name { animation-name: name; } .lead { animation-name: lead; }
+  .w0 { animation-name: w0; } .w1 { animation-name: w1; } .w2 { animation-name: w2; }
+  .c1 { animation-name: c1; } .c2 { animation-name: c2; } .actions { animation-name: cta; }
+  @keyframes name { 0%, 3.85% { width: 0; animation-timing-function: steps(20, end); } 19.23%, 100% { width: 20ch; } }
+  @keyframes lead { 0%, 23.08% { width: 0; animation-timing-function: steps(18, end); } 32.31%, 100% { width: 18ch; } }
+  @keyframes w0 { 0%, 32.31% { width: 0; animation-timing-function: steps(8, end); } 38.46% { width: calc(8ch + 0.36em); animation-timing-function: linear; } 53.85% { width: calc(8ch + 0.36em); animation-timing-function: steps(8, end); } 58.46%, 100% { width: 0; } }
+  @keyframes w1 { 0%, 60% { width: 0; animation-timing-function: steps(5, end); } 63.85% { width: calc(5ch + 0.36em); animation-timing-function: linear; } 79.23% { width: calc(5ch + 0.36em); animation-timing-function: steps(5, end); } 82.31%, 100% { width: 0; } }
+  @keyframes w2 { 0%, 83.85% { width: 0; animation-timing-function: steps(5, end); } 87.69%, 100% { width: calc(5ch + 0.36em); } }
+  @keyframes c1 { 0% { opacity: 1; animation-timing-function: steps(1, end); } 22.31%, 100% { opacity: 0; } }
+  @keyframes c2 { 0% { opacity: 0; animation-timing-function: steps(1, end); } 23.08%, 100% { opacity: 1; } }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  @keyframes cta { 0%, 91.54% { opacity: 0; transform: translateY(8px); } 96.92%, 100% { opacity: 1; transform: none; } }
+</style>

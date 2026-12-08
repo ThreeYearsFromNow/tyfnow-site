@@ -1,0 +1,25 @@
+---
+// Typed TYF + NOW logo (logo chat, 8 Dec 2026): 0.12s a letter, block cursor
+// blinks twice, then goes. Styles only, no script. Reduced motion shows the
+// finished logo (base.css switches animations off). The box has a fixed width,
+// so typing never moves the nav.
+---
+<span class="tl" aria-hidden="true"><span class="clip tyf">TYF</span><span class="clip now"><span class="hl">NOW</span></span><span class="cur"></span></span>
+<style>
+  .tl { position: relative; display: inline-block; width: calc(6ch + 10px); white-space: nowrap; }
+  .clip { display: inline-block; overflow: hidden; vertical-align: top; white-space: pre; }
+  .tyf { width: 3ch; animation: tl-tyf 0.36s steps(3, end) 0.2s both; }
+  .now { width: calc(3ch + 10px); animation: tl-now 0.36s steps(3, end) 0.56s both; }
+  .hl { display: inline-block; padding: 2px 5px; }
+  .cur {
+    position: absolute; top: 0.1em; left: calc(100% + 0.15ch); width: 0.55ch; height: 1.1em;
+    background: var(--paper); opacity: 0;
+    animation: tl-cur 2.4s steps(1, end) both;
+  }
+  @keyframes tl-tyf { from { width: 0; } to { width: 3ch; } }
+  @keyframes tl-now { from { width: 0; } to { width: calc(3ch + 10px); } }
+  /* Visible while typing, then two blinks, then gone. */
+  @keyframes tl-cur {
+    0% { opacity: 1; } 38% { opacity: 0; } 54% { opacity: 1; } 70% { opacity: 0; } 86% { opacity: 1; } 100% { opacity: 0; }
+  }
+</style>

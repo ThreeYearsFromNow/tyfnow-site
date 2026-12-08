@@ -1,0 +1,11 @@
+---
+import home from '../../content/home.json';
+const { thinkAbout: t } = home;
+---
+<section class="container section" aria-labelledby="think-label">
+  <h2 class="label" id="think-label">{t.label}</h2>
+  <p class="statement wide">{t.before} <span class="hl">{t.highlight}</span>{t.after}</p>
+</section>
+<style>
+  .wide { max-width: 900px; }
+</style>

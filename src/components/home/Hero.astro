@@ -1,0 +1,32 @@
+---
+import home from '../../content/home.json';
+const { hero } = home;
+---
+<section id="hero" class="container hero" tabindex="-1">
+  <div class="copy">
+    <h1>{hero.headline} <span class="hl">{hero.highlight}</span></h1>
+    <p class="sub">{hero.subline}</p>
+    <p class="actions">
+      <a class="btn" href={hero.primary.href}>{hero.primary.label}</a>
+      <a href={hero.secondary.href}>{hero.secondary.label}</a>
+    </p>
+  </div>
+  {hero.video && (
+    <figure class="reel">
+      <video controls preload="none" playsinline poster={hero.video.poster} src={hero.video.src} aria-label={hero.video.label}></video>
+      <figcaption><span>SHOWREEL</span><span>{hero.video.duration}</span></figcaption>
+    </figure>
+  )}
+</section>
+<style>
+  .hero { padding-block: 72px 88px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+  .hero:focus { outline: none; }
+  .copy { flex: 1 1 420px; display: flex; flex-direction: column; gap: 26px; align-items: flex-start; }
+  h1 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.25; }
+  .sub { margin: 0; color: var(--grey); }
+  .actions { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; margin: 0; }
+  .actions a:not(.btn) { font-size: var(--size-small); padding: 12px 0; }
+  .reel { flex: 1 1 460px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .reel video { width: 100%; aspect-ratio: 16 / 9; background: var(--ink-placeholder); }
+  figcaption { display: flex; justify-content: space-between; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-label); color: var(--grey); }
+</style>
