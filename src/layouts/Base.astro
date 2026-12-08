@@ -5,8 +5,9 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import site from '../content/site.json';
 
-interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; }
-const props = Astro.props;
+interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; splash?: boolean; }
+const { splash = false, ...props } = Astro.props;
+import Splash from '../components/Splash.astro';
 ---
 <!doctype html>
 <html lang={site.language}>
@@ -16,12 +17,15 @@ const props = Astro.props;
     <Seo {...props} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    {splash && <script is:inline src="/splash.js"></script>}
+    {splash && <noscript><link rel="stylesheet" href="/nojs.css" /></noscript>}
     <slot name="head" />
   </head>
   <body>
+    {splash && <Splash />}
     <a class="skip-link" href="#main">Skip to content</a>
     <Header />
-    <main id="main"><slot /></main>
+    <main id="main" tabindex="-1"><slot /></main>
     <Footer />
   </body>
 </html>

@@ -18,7 +18,7 @@ Crawl, DNS and mail records, free tiers, one-page plan. Output: `stage-0-plan.md
 | 1.6 | Dependabot and weekly live check | `.github/dependabot.yml`; weekly workflow reports and never changes anything |
 | 1.7 | Connect Cloudflare ⏳ | Sherry connects the repo in Cloudflare Workers; a pull request shows a preview link; the preview sends `X-Robots-Tag: noindex` |
 
-## Stage 2 · Homepage and shared components ⬜
+## Stage 2 · Homepage and shared components 🟨
 | # | Task | Done means |
 |---|---|---|
 | 2.1 | Typed TYF + NOW logo in code | Matches the logo chat; stops for reduced motion; no GIF |

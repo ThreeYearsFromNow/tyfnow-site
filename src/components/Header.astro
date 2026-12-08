@@ -1,10 +1,11 @@
 ---
 import site from '../content/site.json';
+import TypedLogo from './TypedLogo.astro';
 const path = Astro.url.pathname;
 ---
 <header class="site-header">
   <div class="container bar">
-    <a href="/" class="logo" aria-label={`${site.name}, home`}>TYF<span class="hl">NOW</span></a>
+    <a href="/" class="logo" aria-label={`${site.name}, home`}><TypedLogo /></a>
     <nav aria-label="Main">
       <ul>
         {site.nav.map((item) => (
@@ -18,7 +19,6 @@ const path = Astro.url.pathname;
 <style>
   .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-block: 22px; }
   .logo { font-family: var(--font-mono); font-weight: 500; font-size: 20px; text-decoration: none; }
-  .logo .hl { padding: 2px 5px; }
   nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; }
   ul { display: flex; flex-wrap: wrap; gap: 8px 28px; list-style: none; margin: 0; padding: 0; }
   ul a { font-size: var(--size-small); text-decoration: none; padding: 12px 0; display: inline-block; }

@@ -39,3 +39,12 @@ img, video { max-width: 100%; height: auto; display: block; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Homepage sections (Doc B): ruled top, uppercase label, 72px rhythm. */
+.section { border-top: 1px solid var(--rule); padding-block: var(--section-pad); display: flex; flex-direction: column; gap: 36px; }
+.label { margin: 0; font-family: var(--font-sans); font-size: var(--size-label); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--grey); }
+.statement { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-statement); line-height: 1.35; }
+.muted { color: var(--grey); }
+.measure { max-width: 760px; margin: 0; }
+html.splash-on { overflow: hidden; }
+main:focus { outline: none; }

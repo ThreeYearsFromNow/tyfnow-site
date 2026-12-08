@@ -1,0 +1,30 @@
+# Working rules for threeyearsfromnow.com
+
+Sherry owns this repo. These rules come from the brief and from Sherry's corrections. Add each new correction here in the same turn it is made.
+
+## Process
+- Work in small chunks. Write it in markdown first. Each stage needs Sherry's yes before it starts. Batch the asks into one list per stage.
+- Use a task branch and a PR. Sherry merges. Never merge into main yourself.
+- Log rough hours per stage in docs/LOG.md. Keep runs lean on tokens.
+- Launch steps each need Sherry's go.
+- Archive first. Nothing is deleted without "Go ahead and delete".
+
+## Security and data
+- Never change DNS. Never add a paid service, or a third-party script that isn't listed in public/_headers.
+- Any key goes into Cloudflare as a Secret, entered by Sherry. Never put one in chat, the repo or a log.
+- No personal data stored on the site. No confirmation emails to visitors.
+
+## Copy
+- British English and sentence case. Plain, direct, dry.
+- Never mention American Express, or named agencies or people from old credits (Krow, McCann and so on). "IKEA Space Solutions" is fine.
+- The audience is "business owners". TYFNOW is a "growth studio", never a marketing agency.
+- One yellow-highlighted key word per block.
+- Headlines have no full stop at the end. The one exception is the homepage hero, which is two sentences on two lines, both ending with a full stop (Sherry, 8 Dec 2026).
+
+## Corrections log
+- 8 Dec 2026: the typed intro is a splash screen in front of the homepage, not a section on it.
+- 8 Dec 2026: on the splash, "How will your" stays on screen. Only the end retypes: business run, then brand be seen, then story told.
+- 8 Dec 2026: the homepage hero has its first sentence on line 1 and its second on line 2, with a video on the right.
+- 8 Dec 2026: "What we've made" on the homepage is one row of three. The Work page shows the rest.
+- 8 Dec 2026: the splash highlights business, brand and story in turn. The last typed line is "Make it epic". The only button is "Enter the site", which takes you into the site. Version A (one line retyping) was chosen over stacked lines.
+- 8 Dec 2026: the splash holds each question for 1 second before deleting it (was 2 seconds).

@@ -1,0 +1,19 @@
+---
+import home from '../../content/home.json';
+const { closing } = home;
+---
+<section class="closing" aria-labelledby="closing-heading">
+  <div class="container inner">
+    <h2 id="closing-heading">{closing.heading} <span class="hl">{closing.highlight}</span></h2>
+    <p>{closing.text}</p>
+    <a class="btn dark" href={closing.button.href}>{closing.button.label}</a>
+  </div>
+</section>
+<style>
+  .closing { background: var(--paper); color: var(--black); }
+  .inner { padding-block: 88px; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
+  h2 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-closing); line-height: 1.22; }
+  p { margin: 0; max-width: 560px; }
+  .btn.dark { background: var(--black); color: var(--paper); }
+  .btn.dark:hover { background: var(--yellow); color: var(--black); }
+</style>

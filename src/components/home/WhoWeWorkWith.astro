@@ -1,0 +1,23 @@
+---
+import home from '../../content/home.json';
+const { whoWeWorkWith: w } = home;
+---
+<section class="container section" aria-labelledby="who-label">
+  <h2 class="label" id="who-label">{w.label}</h2>
+  <div class="cards">
+    {w.cards.map((c) => (
+      <div class="card">
+        <h3>{c.title}</h3>
+        <p>{c.text}</p>
+      </div>
+    ))}
+  </div>
+  <p class="measure">{w.line}</p>
+  <p class="statement">{w.signoff.text} <span class="hl">{w.signoff.highlight}</span></p>
+</section>
+<style>
+  .cards { display: flex; flex-wrap: wrap; gap: 24px; }
+  .card { flex: 1 1 320px; background: var(--ink-raised); padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+  h3 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: 17px; }
+  .card p { margin: 0; }
+</style>
