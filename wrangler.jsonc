@@ -13,6 +13,8 @@
   // Preview link on every pull request. Previews are kept out of search by
   // noindex (see scripts/finalise-build.mjs).
   "preview_urls": true,
+  // Required by the dashboard's preview deploy command (npx wrangler preview).
+  "previews": {},
   "workers_dev": true,
   "observability": { "enabled": false }
 }
