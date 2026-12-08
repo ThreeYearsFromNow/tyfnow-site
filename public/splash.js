@@ -13,7 +13,6 @@
     var behind = document.querySelectorAll('body > :not(#splash)');
     behind.forEach(function (n) { n.inert = true; });
 
-    var version = new URLSearchParams(location.search).get('splash') === 'b' ? 'b' : 'a';
     var lines = JSON.parse(el.getAttribute('data-lines'));
     var keep = (el.getAttribute('data-prefix') || '').length; // A: stays on screen between lines
     var closeLine = el.getAttribute('data-close');
@@ -53,16 +52,14 @@
 
     var qTargets, closeTarget;
     box.textContent = '';
-    if (version === 'b') { qTargets = lines.map(function () { return row(); }); }
-    else { qTargets = [row()]; }
+    qTargets = [row()];
     closeTarget = row('close');
     // Copy the scoped style attribute Astro gave the original rows.
     var scope = Array.prototype.find.call(el.attributes, function (a) { return /^data-astro-cid/.test(a.name); });
     if (scope) box.querySelectorAll('p, span').forEach(function (n) { n.setAttribute(scope.name, ''); });
 
     function finalFrame() {
-      if (version === 'b') lines.forEach(function (l, i) { show(qTargets[i], l); });
-      else show(qTargets[0], lines[lines.length - 1]);
+      show(qTargets[0], lines[lines.length - 1]);
       show(closeTarget, closeLine);
     }
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { finalFrame(); return; }
@@ -79,23 +76,16 @@
     cur.classList.add('on');
     t = type(nameEl, name, 0, t) + 500;
 
-    if (version === 'b') {
-      lines.forEach(function (line, i) {
-        at(t, function () { moveCursor(qTargets[i]); });
-        t = type(qTargets[i], line, 0, t) + 900;
-      });
-    } else {
-      at(t, function () { moveCursor(qTargets[0]); });
-      lines.forEach(function (line, idx) {
-        var L = len(line);
-        t = type(qTargets[0], line, idx === 0 ? 0 : keep, t);
-        if (idx < lines.length - 1) {
-          t += HOLD;
-          for (var j = L - 1; j >= keep; j--) (function (n, k) { at(t + k * DEL, function () { show(qTargets[0], line, n); }); })(j, L - j);
-          t += (L - keep) * DEL + 300;
-        } else t += 900;
-      });
-    }
+    at(t, function () { moveCursor(qTargets[0]); });
+    lines.forEach(function (line, idx) {
+      var L = len(line);
+      t = type(qTargets[0], line, idx === 0 ? 0 : keep, t);
+      if (idx < lines.length - 1) {
+        t += HOLD;
+        for (var j = L - 1; j >= keep; j--) (function (n, k) { at(t + k * DEL, function () { show(qTargets[0], line, n); }); })(j, L - j);
+        t += (L - keep) * DEL + 300;
+      } else t += 900;
+    });
     at(t, function () { moveCursor(closeTarget); });
     t = type(closeTarget, closeLine, 0, t);
     at(t + 500, function () { actions.classList.remove('wait'); });
