@@ -29,3 +29,4 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 - 8 Dec 2026: the splash highlights business, brand and story in turn. The last typed line is "Make it epic". The only button is "Enter the site", which takes you into the site. Version A (one line retyping) was chosen over stacked lines.
 - 8 Dec 2026: the splash holds each question for 1 second before deleting it (was 2 seconds).
 - 8 Dec 2026: no "Get in touch" button in the nav; the nav links sit on the right. Hero line 2 is "We'll turn it into a brand." The hero's second link reads "See others' stories".
+- 8 Dec 2026: the TYF NOW logo loops, in the header and on the splash: the cursor blinks, then NOW deletes and retypes, as on the live site.

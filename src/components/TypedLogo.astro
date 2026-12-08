@@ -1,25 +1,32 @@
 ---
-// Typed TYF + NOW logo (logo chat, 8 Dec 2026): 0.12s a letter, block cursor
-// blinks twice, then goes. Styles only, no script. Reduced motion shows the
-// finished logo (base.css switches animations off). The box has a fixed width,
-// so typing never moves the nav.
+// Typed TYF + NOW logo (logo chat and live site, 8 Dec 2026). Types in once at
+// 0.12s a letter, then loops: the cursor blinks, NOW deletes and retypes.
+// Styles only, no script. The box has a fixed width, so the nav never moves.
+// Reduced motion shows the finished logo (base.css switches animations off).
 ---
 <span class="tl" aria-hidden="true"><span class="clip tyf">TYF</span><span class="clip now"><span class="hl">NOW</span></span><span class="cur"></span></span>
 <style>
-  .tl { position: relative; display: inline-block; width: calc(6ch + 10px); white-space: nowrap; }
+  .tl { display: inline-block; width: calc(6ch + 10px + 0.7ch); white-space: nowrap; }
   .clip { display: inline-block; overflow: hidden; vertical-align: top; white-space: pre; }
   .tyf { width: 3ch; animation: tl-tyf 0.36s steps(3, end) 0.2s both; }
-  .now { width: calc(3ch + 10px); animation: tl-now 0.36s steps(3, end) 0.56s both; }
+  .now {
+    width: calc(3ch + 10px);
+    animation: tl-now 0.36s steps(3, end) 0.56s both, tl-loop 6s linear 0.92s infinite;
+  }
   .hl { display: inline-block; padding: 2px 5px; }
   .cur {
-    position: absolute; top: 0.1em; left: calc(100% + 0.15ch); width: 0.55ch; height: 1.1em;
-    background: var(--paper); opacity: 0;
-    animation: tl-cur 2.4s steps(1, end) both;
+    display: inline-block; vertical-align: top; width: 0.55ch; height: 1.1em; margin: 0.1em 0 0 0.15ch;
+    background: var(--paper); animation: tl-blink 1s steps(1, end) infinite;
   }
   @keyframes tl-tyf { from { width: 0; } to { width: 3ch; } }
   @keyframes tl-now { from { width: 0; } to { width: calc(3ch + 10px); } }
-  /* Visible while typing, then two blinks, then gone. */
-  @keyframes tl-cur {
-    0% { opacity: 1; } 38% { opacity: 0; } 54% { opacity: 1; } 70% { opacity: 0; } 86% { opacity: 1; } 100% { opacity: 0; }
+  /* Every 6s: hold with the cursor blinking, delete NOW, pause, retype NOW. */
+  @keyframes tl-loop {
+    0% { width: calc(3ch + 10px); }
+    75% { width: calc(3ch + 10px); animation-timing-function: steps(3, end); }
+    80% { width: 0; }
+    86% { width: 0; animation-timing-function: steps(3, end); }
+    92%, 100% { width: calc(3ch + 10px); }
   }
+  @keyframes tl-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
 </style>

@@ -8,6 +8,7 @@
 // without script (/nojs.css); reduced motion shows the last frame. Same URL as
 // the homepage, so search engines read the homepage underneath.
 import home from '../content/home.json';
+import TypedLogo from './TypedLogo.astro';
 const { intro } = home;
 const plain = (l: string) => l.replace(/[\[\]]/g, '');
 const parts = (l: string) => { const m = l.match(/^(.*)\[(.*)\](.*)$/); return m ? [m[1], m[2], m[3]] : [l, '', '']; };
@@ -17,7 +18,7 @@ const close = parts(intro.close);
 <div class="splash" id="splash" role="dialog" aria-modal="true" aria-label="Introduction"
   data-lines={JSON.stringify(intro.lines)} data-prefix={intro.prefix} data-close={intro.close}>
   <div class="bar">
-    <span class="mark" aria-hidden="true">TYF<span class="hl">NOW</span></span>
+    <span class="mark"><TypedLogo /></span>
     <button type="button" class="link" data-enter>{intro.skipLabel}</button>
   </div>
   <div class="stage">
@@ -46,7 +47,6 @@ const close = parts(intro.close);
   :global(html.no-splash) .splash, .splash[hidden] { display: none; }
   .bar, .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px var(--gutter); }
   .mark { font-family: var(--font-mono); font-weight: 500; font-size: 20px; }
-  .mark .hl { padding: 2px 5px; }
   .link { background: none; border: 0; color: var(--paper); font: inherit; font-size: var(--size-small); padding: 12px 0; text-decoration: underline; cursor: pointer; }
   .link:hover { color: var(--grey); }
   button.btn { border-top: 0; border-right: 0; border-bottom: 0; cursor: pointer; }
