@@ -64,7 +64,7 @@
     }
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { finalFrame(); return; }
 
-    var t = 500, TYPE = 70, DEL = 35, HOLD = 2000;
+    var t = 500, TYPE = 70, DEL = 35, HOLD = 1000; // about a beat: the lines are short (Sherry, 8 Dec 2026)
     function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
     function type(target, line, from, start) {
       var L = len(line);
