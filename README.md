@@ -14,4 +14,4 @@ npm test             # page and config rules
 npm run preview      # local Cloudflare server on :8787
 ```
 
-The previous static site (October 2026) is kept at the tag `archive/static-site-2026-10`.
+The previous static site (October 2026) is kept on the branch `archive/static-site-2026-10`.

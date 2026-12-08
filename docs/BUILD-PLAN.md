@@ -10,7 +10,7 @@ Crawl, DNS and mail records, free tiers, one-page plan. Output: `stage-0-plan.md
 ## Stage 1 · Foundation 🔄
 | # | Task | Done means |
 |---|---|---|
-| 1.1 | Replace the old static site with an Astro scaffold | Old files gone from `main` (kept at tag `archive/static-site-2026-10`); `npm run build` passes |
+| 1.1 | Replace the old static site with an Astro scaffold | Old files gone from `main` (kept on branch `archive/static-site-2026-10`); `npm run build` passes |
 | 1.2 | Rules, plan, log | `CLAUDE.md`, this file and `docs/LOG.md` exist and match the brief |
 | 1.3 | Headers, redirects, Cloudflare config as files | `public/_headers`, `public/_redirects`, `wrangler.jsonc`; header check passes on the local Cloudflare server |
 | 1.4 | Content as data, base layout, tokens | Site facts and homepage copy in `src/content`; header and footer read from data |
