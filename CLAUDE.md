@@ -23,6 +23,7 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 
 ## Corrections log
 - 8 Dec 2026: the typed intro is a splash screen in front of the homepage, not a section on it.
-- 8 Dec 2026: on the splash, "How will your" stays on screen. Only the end retypes: business run, then brand be seen, then story felt. The emphasis is on brand and story.
+- 8 Dec 2026: on the splash, "How will your" stays on screen. Only the end retypes: business run, then brand be seen, then story felt.
 - 8 Dec 2026: the homepage hero has its first sentence on line 1 and its second on line 2, with a video on the right.
 - 8 Dec 2026: "What we've made" on the homepage is one row of three. The Work page shows the rest.
+- 8 Dec 2026: the splash highlights business, brand and story in turn. "Let's build something epic" is typed as the last line. The only button is "Enter the site", which takes you into the site. Version B (/?splash=b) types the three questions stacked on their own lines instead of retyping one line.
