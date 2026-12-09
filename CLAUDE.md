@@ -43,3 +43,8 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 - 9 Dec 2026: no button in the hero. Calls to action will be one consistent set across the site. On desktop the hero sub-line is two lines: story + impression, then the studio line.
 - 9 Dec 2026: images get descriptive file names (client, what it shows) and alt text that names the client, the work and Three Years From Now.
 - 9 Dec 2026: Conference Badges is split into separate projects, each with its own page: Conference Badges branding (/work/conference-badges-branding, the hero image), and Conference Badges digital presence (website, then LinkedIn). The hero caption reads "Conference Badges branding".
+- 9 Dec 2026: the Astro site and the live Squarespace site stay exact copies; every change goes to both.
+- 9 Dec 2026: hero headline is "Operate like a lean business." / "Show up like a memorable brand." with brand highlighted (replaces "You run the business").
+- 9 Dec 2026: closing button reads "Let's build something epic". Blog is out of the top nav but stays in the footer. Nav reads Work, Services, About us, Contact us. Logo, nav and every section sit on the same content edges as the hero image.
+- 9 Dec 2026: one type scale: H1 56, section headings 32 mono in sentence case (no small uppercase labels), body 22 mono, captions 18 mono. Phones: 30, 26, 18, 16.
+- 9 Dec 2026: footer: email (mono, yellow underline), copyright, company number under it, Privacy policy and Terms of use side by side; then UK Branding studio, UK Creative studio, UK Design studio, UK Branding agency, UK Marketing company (kept for search); then Work, Services, About us, Contact us, Blog; LinkedIn and Instagram as icons on the right.

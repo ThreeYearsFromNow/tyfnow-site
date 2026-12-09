@@ -21,11 +21,11 @@
     "close": "Make it [epic]"
   },
   "hero": {
-    "headline": "You run the business.",
+    "headline": "Operate like a lean business.",
     "highlight": "brand",
     "subline": "Every business has a story. Every customer leaves with an [impression].",
     "video": null,
-    "line2": "We'll turn it into a",
+    "line2": "Show up like a memorable",
     "end": ".",
     "image": {
       "src": "/images/home/conference-badges-logo-rebrand-before-after.webp",
@@ -109,7 +109,7 @@
     "highlight": "epic",
     "text": "An honest assessment. No hard sell. No long discovery call.",
     "button": {
-      "label": "Tell us what's not working",
+      "label": "Let's build something epic",
       "href": "/contact-us"
     }
   }

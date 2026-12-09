@@ -9,8 +9,9 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--ink);
-  color: var(--paper);
-  font-family: var(--font-sans);
+  color: var(--body-text);
+  font-family: var(--font-mono);
+  font-weight: 500;
   font-size: var(--size-body);
   line-height: 1.55;
 }
@@ -40,10 +41,13 @@ img, video { max-width: 100%; height: auto; display: block; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-/* Homepage sections (Doc B): ruled top, uppercase label, 72px rhythm. */
-.section { border-top: 1px solid var(--rule); padding-block: var(--section-pad); display: flex; flex-direction: column; gap: 36px; }
-.label { margin: 0; font-family: var(--font-sans); font-size: var(--size-label); font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--grey); }
-.statement { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-statement); line-height: 1.35; }
+/* Homepage sections: ruled top, section heading, 72px rhythm. */
+.section { position: relative; padding-block: var(--section-pad); display: flex; flex-direction: column; gap: 36px; }
+/* The rule sits on the content edges, in line with the logo, menu and hero image (Sherry, 9 Dec 2026). */
+.section::before { content: ''; position: absolute; top: 0; left: var(--gutter); right: var(--gutter); border-top: 1px solid var(--rule); }
+h1, h2, h3 { color: var(--paper); }
+.label { margin: 0; font-family: var(--font-mono); font-size: var(--size-heading); font-weight: 500; line-height: 1.2; color: var(--paper); }
+.statement { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-statement); line-height: 1.55; }
 .muted { color: var(--grey); }
 .measure { max-width: 760px; margin: 0; }
 html.splash-on { overflow: hidden; }

@@ -27,7 +27,7 @@ const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : n
   .hero:focus { outline: none; }
   .copy { display: flex; flex-direction: column; gap: 28px; align-items: center; text-align: center; }
   h1 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.15; }
-  .sub { margin: 0; color: var(--grey); max-width: 46ch; }
+  .sub { margin: 0; color: var(--body-text); max-width: 46ch; }
   /* Desktop: story + impression on line 1, the studio line on line 2 (Sherry, 9 Dec 2026). */
   @media (min-width: 1024px) { .sub { max-width: none; } .s1, .s2 { display: block; } }
   .l1, .l2 { display: block; }
@@ -38,5 +38,5 @@ const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : n
   .feature img { display: block; width: 100%; height: auto; }
   .frame { display: block; aspect-ratio: 2400 / 1110; background: var(--ink-placeholder); }
   .feature a:hover .frame, .feature a:hover img { opacity: 0.92; }
-  figcaption { font-family: var(--font-mono); font-weight: 500; font-size: var(--size-label); color: var(--grey); text-transform: uppercase; }
+  figcaption { font-family: var(--font-mono); font-weight: 500; font-size: var(--size-caption); color: var(--paper); }
 </style>
