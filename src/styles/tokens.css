@@ -8,7 +8,7 @@
   --paper-rule: #c9c9c4;
   --black: #111111;
   --grey: #b5b5b5;
-  --yellow: #ffe14a;       /* highlighter: one key word per block */
+  --yellow: #f9df6a;       /* highlighter: one key word per block, as on the live site (9 Dec 2026) */
 
   --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
   --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
