@@ -1,9 +1,9 @@
 ---
 // Splash screen before the homepage (Sherry, 8 Dec 2026). Covers the screen on
 // arrival at /, types the name, then the three questions, then "Let's make it
-// epic"; the Enter the site button takes you in. "How will your"
-// stays on screen; only the ending retypes; the last question rests, with the
-// closing line under it. /splash.js runs the typing.
+// epic"; the Enter the site button takes you in. Each question types in
+// whole, holds, deletes, and the next types in its place; the last question
+// rests, with the closing line under it (Sherry, 9 Dec 2026). /splash.js runs the typing.
 // Skipped when the visitor came from another page of this site; hidden
 // without script (/nojs.css); reduced motion shows the last frame. Same URL as
 // the homepage, so search engines read the homepage underneath.
@@ -59,6 +59,8 @@ const close = parts(intro.close);
   /* Lines never wrap on desktop, so the cursor can't fall onto a line of its own (live site, 9 Dec 2026). */
   @media (min-width: 768px) { .q { white-space: nowrap; } }
   .q { margin: 0; min-height: 1.3em; }
+  /* Phones: questions wrap onto two lines; room is kept so nothing moves, and the cursor is hidden (live site, 9 Dec 2026). */
+  @media (max-width: 767px) { .q:not(.close) { min-height: 2.6em; } .box .cur { display: none; } }
   .q + .q { margin-top: 0.5em; }
   .q.close { margin-top: 1.4em; }
   .q :global(.hl) { padding: 0 0.18em; }
