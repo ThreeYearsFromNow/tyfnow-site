@@ -39,3 +39,4 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 - 9 Dec 2026: the splash goes back to "How will your business run? / brand be seen? / story unfold?" and "Make it epic". "Becoming" is liked but that version was not it.
 - 9 Dec 2026: never say on the site that we work like a film or use film as the method; only allude to it (vision, story, scenes). Hero button is "Let's build something epic". The work section opens with a short line about other business owners' stories.
 - 9 Dec 2026: hero headline back to "You run the business." / "We'll turn it into a brand." (replaces the "Operate like a business" revert above).
+- 9 Dec 2026: hero sub-line is "Every business has a story. Every customer leaves with an impression. We're a design-based growth studio that makes them match." with "impression" highlighted.

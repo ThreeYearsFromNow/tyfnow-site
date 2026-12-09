@@ -5,12 +5,13 @@
 import { existsSync } from 'node:fs';
 import home from '../../content/home.json';
 const { hero } = home;
+const sub = hero.subline.match(/^(.*)\[(.*)\](.*)$/) ?? [hero.subline, hero.subline, '', ''];
 const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : null;
 ---
 <section id="hero" class="container hero">
   <div class="copy">
     <h1><span class="l1">{hero.headline}</span> <span class="l2">{hero.line2} <span class="hl">{hero.highlight}</span>{hero.end}</span></h1>
-    <p class="sub">{hero.subline}</p>
+    <p class="sub">{sub[1]}{sub[2] && <span class="hl">{sub[2]}</span>}{sub[3]}</p>
     <p class="actions">
       <a class="btn" href={hero.primary.href}>{hero.primary.label}</a>
     </p>
