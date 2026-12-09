@@ -8,7 +8,7 @@
     "lines": [
       "Will you be running a business, or a [brand]?",
       "What [journey] will you have been on?",
-      "What [story] will you look back on?"
+      "What’s the [story] you will look back on?"
     ],
     "skipLabel": "Skip intro",
     "enter": {
@@ -60,7 +60,7 @@
       "label": "See all the work",
       "href": "/work"
     },
-    "intro": "Other business owners' stories. Some became [brands]. Some are just getting started."
+    "intro": "Other business owners' stories."
   },
   "whatWeDo": {
     "label": "What we do",
