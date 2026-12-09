@@ -23,11 +23,7 @@
   "hero": {
     "headline": "You run the business.",
     "highlight": "brand",
-    "subline": "Every business has a story. Every customer leaves with an [impression]. We're a design-based growth studio that makes them match.",
-    "primary": {
-      "label": "Let's build something epic",
-      "href": "/contact-us"
-    },
+    "subline": "Every business has a story. Every customer leaves with an [impression].",
     "video": null,
     "line2": "We'll turn it into a",
     "end": ".",
@@ -38,7 +34,8 @@
       "width": 2400,
       "height": 1125,
       "caption": "Conference Badges, before and after"
-    }
+    },
+    "subline2": "We're a design-based growth studio that makes them match."
   },
   "made": {
     "label": "What we've made",

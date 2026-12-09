@@ -11,10 +11,7 @@ const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : n
 <section id="hero" class="container hero">
   <div class="copy">
     <h1><span class="l1">{hero.headline}</span> <span class="l2">{hero.line2} <span class="hl">{hero.highlight}</span>{hero.end}</span></h1>
-    <p class="sub">{sub[1]}{sub[2] && <span class="hl">{sub[2]}</span>}{sub[3]}</p>
-    <p class="actions">
-      <a class="btn" href={hero.primary.href}>{hero.primary.label}</a>
-    </p>
+    <p class="sub"><span class="s1">{sub[1]}{sub[2] && <span class="hl">{sub[2]}</span>}{sub[3]}</span> <span class="s2">{hero.subline2}</span></p>
   </div>
   <figure class="feature">
     <a href={hero.image.href} aria-label={img ? undefined : hero.image.alt}>
@@ -31,8 +28,8 @@ const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : n
   .copy { display: flex; flex-direction: column; gap: 28px; align-items: center; text-align: center; }
   h1 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.15; }
   .sub { margin: 0; color: var(--grey); max-width: 46ch; }
-  .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 28px; align-items: center; margin: 0; }
-  .actions a:not(.btn) { font-size: var(--size-small); padding: 12px 0; }
+  /* Desktop: story + impression on line 1, the studio line on line 2 (Sherry, 9 Dec 2026). */
+  @media (min-width: 1024px) { .sub { max-width: none; } .s1, .s2 { display: block; } }
   .l1, .l2 { display: block; }
   /* Each sentence on its own line (Sherry, 8 Dec 2026); wraps only on small screens. */
   @media (min-width: 1024px) { .l1, .l2 { white-space: nowrap; } }
