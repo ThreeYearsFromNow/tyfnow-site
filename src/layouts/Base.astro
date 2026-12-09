@@ -8,12 +8,17 @@ import site from '../content/site.json';
 interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; splash?: boolean; }
 const { splash = false, ...props } = Astro.props;
 import Splash from '../components/Splash.astro';
+// Preload the body font so text doesn't reflow when it arrives (layout shift).
+import monoUrl from '@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2?url';
+import sansUrl from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2?url';
 ---
 <!doctype html>
 <html lang={site.language}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href={monoUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={sansUrl} as="font" type="font/woff2" crossorigin />
     <Seo {...props} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
