@@ -42,3 +42,4 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 - 9 Dec 2026: hero sub-line is "Every business has a story. Every customer leaves with an impression. We're a design-based growth studio that makes them match." with "impression" highlighted.
 - 9 Dec 2026: no button in the hero. Calls to action will be one consistent set across the site. On desktop the hero sub-line is two lines: story + impression, then the studio line.
 - 9 Dec 2026: images get descriptive file names (client, what it shows) and alt text that names the client, the work and Three Years From Now.
+- 9 Dec 2026: Conference Badges is split into separate projects, each with its own page: Conference Badges branding (/work/conference-badges-branding, the hero image), and Conference Badges digital presence (website, then LinkedIn). The hero caption reads "Conference Badges branding".
