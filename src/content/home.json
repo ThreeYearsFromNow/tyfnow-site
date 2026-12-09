@@ -6,9 +6,9 @@
   "intro": {
     "name": "Three years from now",
     "lines": [
-      "How will your [business] run?",
-      "How will your [brand] be seen?",
-      "How will your [story] unfold?"
+      "Will you be running a business, or a [brand]?",
+      "What [journey] will you have been on?",
+      "What [story] will you look back on?"
     ],
     "skipLabel": "Skip intro",
     "enter": {
@@ -16,8 +16,8 @@
     },
     "footerLeft": "A design-based growth studio",
     "footerRight": "threeyearsfromnow.com",
-    "_note": "Square brackets mark the highlighted word. Every line starts with the prefix, which stays on screen; only the rest retypes.",
-    "prefix": "How will your ",
+    "_note": "Square brackets mark the highlighted word. Each question types in whole, holds, deletes, and the next types in its place; the last one stays.",
+    "prefix": "",
     "close": "Make it [epic]"
   },
   "hero": {
