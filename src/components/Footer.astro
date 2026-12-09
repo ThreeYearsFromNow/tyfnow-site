@@ -3,6 +3,7 @@
 // copyright, company number, Privacy policy and Terms of use; then the UK search
 // phrases; then the site pages; LinkedIn and Instagram as icons on the right.
 import site from '../content/site.json';
+import TypedLogo from './TypedLogo.astro';
 const year = new Date().getFullYear();
 const icons: Record<string, string> = {
   LinkedIn: 'M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3v-11zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.64-1.6-2.64-1.61 0-1.86 1.26-1.86 2.56v4.91h-4v-11z',
@@ -12,10 +13,11 @@ const icons: Record<string, string> = {
 <footer class="site-footer">
   <div class="container grid">
     <div class="col main">
+      <a href="/" class="flogo" aria-label={`${site.name}, home`}><TypedLogo still /></a>
       <a class="email" href={`mailto:${site.email}`}>Contact us at {site.email}</a>
-      <p>Copyright © {year} {site.name}. All rights reserved.</p>
-      <p>Company No. {site.company.number}</p>
-      <ul class="inline">
+      <p class="small">Copyright © {year} {site.name}. All rights reserved.</p>
+      <ul class="inline small">
+        <li>Company No. {site.company.number}</li>
         {site.footerLinks.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
       </ul>
     </div>
@@ -46,7 +48,12 @@ const icons: Record<string, string> = {
   a { color: var(--paper); text-decoration: none; display: inline-block; padding: 4px 0; }
   a:hover { color: var(--yellow); }
   .email { text-decoration: underline; text-decoration-color: var(--yellow); text-underline-offset: 4px; margin-bottom: 8px; }
-  .inline { display: flex; flex-wrap: nowrap; gap: 0 18px; white-space: nowrap; list-style: none; margin: 8px 0 0; padding: 0; }
+  .inline { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 18px; white-space: nowrap; list-style: none; margin: 0; padding: 0; }
+  /* Logo above the email; copyright, then company number, Privacy and Terms on one line, small (Sherry, 9 Dec 2026). */
+  .flogo { font-family: var(--font-mono); font-weight: 500; font-size: 32px; padding: 0; margin-bottom: 18px; }
+  .small, .small a { font-family: var(--font-sans); font-weight: 400; font-size: 14px; }
+  .small { color: var(--grey); }
+  @media (max-width: 767px) { .small, .small a { font-size: 13px; } .inline { gap: 0 12px; } }
   .social { flex-direction: row; gap: 16px; }
   @media (min-width: 768px) { .social { justify-content: flex-end; } }
   .social a { padding: 10px 0; }
