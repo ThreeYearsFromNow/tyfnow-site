@@ -32,3 +32,7 @@
 @media (max-width: 767px) {
   :root { --size-body: 18px; --size-heading: 26px; --size-caption: 16px; }
 }
+/* Inner pages: body copy 17 on phones, as on the live site (9 Dec 2026). */
+@media (max-width: 767px) {
+  body.inner { --size-body: 17px; }
+}

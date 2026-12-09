@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Services: branding, websites and growth | Three Years From Now",
+    "description": "A small UK growth studio for branding, website design and growth marketing, for business owners who have outgrown doing it themselves."
+  },
+  "title": "Our services",
+  "lead": "We're a small UK studio for branding, website design and growth marketing, for businesses that have outgrown doing it themselves. We limit how many clients we take on. Not because we're precious, but because the alternative is [mediocre].",
+  "heroImage": "London, Millennium Bridge",
+  "logosLabel": "We have worked with",
+  "logos": ["TodayTix", "Huawei", "UNICEF", "IKEA", "Siemens", "Barclays", "Fiat"],
+  "whatWeDo": {
+    "heading": "What we do",
+    "text": "We work across three areas: branding, websites and growth marketing. Most clients need more than one, [just not all at once]. We start with what is costing you most in time, missed opportunities or credibility, and work through your list from there.",
+    "items": [
+      {
+        "title": "Branding",
+        "paragraphs": [
+          "Your brand is either working for you or against you. If clients can't tell what you do, why you're different, or why they should trust you, the brand is the problem, not your sales process.",
+          "We build brand identities that give your business a clear voice and a consistent presence: visual identity, positioning, messaging, and guidelines your team can actually use."
+        ],
+        "covers": ["Brand strategy and positioning", "Logo and visual identity", "Brand guidelines", "Messaging and tone of voice"]
+      },
+      { "title": "Website design", "paragraphs": [], "covers": [] },
+      { "title": "Growth marketing", "paragraphs": [], "covers": [] }
+    ]
+  },
+  "howWeWork": {
+    "heading": "How we work",
+    "steps": [
+      { "title": "Plan with purpose", "text": "Together, we outline a path forward that's realistic, strategic, and built around what you need." },
+      { "title": "Start with the quick wins", "text": "We begin where it hurts most. That's week one. Everything after builds on a foundation that's already working." },
+      { "title": "Collaborate openly", "text": "You're part of the process. Communication stays open and decisions are shared. No black boxes, no surprises." },
+      { "title": "No outsourcing", "text": "You talk to the people actually doing the work. We don't hand over and disappear." }
+    ]
+  },
+  "quotes": {
+    "label": "What clients say",
+    "items": [
+      { "text": "Great service from day one and we are [still working] with TYFNOW.", "name": "Shabz M.", "role": "CEO at Sporthopod" }
+    ]
+  },
+  "help": {
+    "heading": "How can we help you?",
+    "text": "Tell us a little about your business and what is not working. We will read it properly and come back to you within [48 hours]."
+  }
+}

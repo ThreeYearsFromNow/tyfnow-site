@@ -48,5 +48,6 @@
     { "label": "About us", "href": "/about-us" },
     { "label": "Contact us", "href": "/contact-us" },
     { "label": "Blog", "href": "/blog" }
-  ]
+  ],
+  "cta": "Let's build something epic"
 }

@@ -25,4 +25,5 @@ const path = Astro.url.pathname;
   ul a { font-family: var(--font-sans); font-weight: 400; color: var(--paper); font-size: var(--size-small); text-decoration: none; padding: 12px 0; display: inline-block; }
   /* Current page: yellow fill, black text (Sherry, 9 Dec 2026, as on the live site). */
   ul a[aria-current='page'] { background: var(--yellow); color: var(--black); padding-inline: 6px; }
+  @media (max-width: 767px) { ul { gap: 8px 18px; } ul a[aria-current='page'] { margin-inline: -6px; } }
 </style>

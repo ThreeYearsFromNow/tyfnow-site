@@ -1,0 +1,6 @@
+---
+// Renders text with one [highlighted] word in yellow (one per block).
+interface Props { text: string }
+const m = Astro.props.text.match(/^([\s\S]*?)\[([^\]]+)\]([\s\S]*)$/);
+---
+{m ? <Fragment>{m[1]}<span class="hl">{m[2]}</span>{m[3]}</Fragment> : <Fragment>{Astro.props.text}</Fragment>}

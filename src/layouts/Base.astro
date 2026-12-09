@@ -5,8 +5,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import site from '../content/site.json';
 
-interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; splash?: boolean; }
-const { splash = false, ...props } = Astro.props;
+interface Props { title: string; description: string; image?: string; type?: 'website' | 'article'; splash?: boolean; inner?: boolean; }
+const { splash = false, inner = false, ...props } = Astro.props;
 import Splash from '../components/Splash.astro';
 // Preload the body font so text doesn't reflow when it arrives (layout shift).
 import monoUrl from '@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2?url';
@@ -26,7 +26,7 @@ import sansUrl from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-nor
     {splash && <noscript><link rel="stylesheet" href="/nojs.css" /></noscript>}
     <slot name="head" />
   </head>
-  <body>
+  <body class={inner ? 'inner' : undefined}>
     {splash && <Splash />}
     <a class="skip-link" href="#main">Skip to content</a>
     <Header />

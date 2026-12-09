@@ -1,12 +1,8 @@
 {
   "_note": "Pages linked from the site but not built yet. Each build-plan task removes its page from this list; the list must be empty before launch.",
   "pages": [
-    "/work",
     "/work/siemens",
     "/work/todaytixgroup",
-    "/services",
-    "/about-us",
-    "/contact-us",
     "/blog",
     "/privacy-policy",
     "/cookies",
@@ -18,6 +14,11 @@
     "/work/sporthopod",
     "/work/spacesolutionsikea",
     "/work/huawei",
-    "/work/conference-badges-branding"
+    "/work/conference-badges-branding",
+    "/work/kids-clubs",
+    "/work/velvis",
+    "/work/wetha-app",
+    "/work/mccarthy-stone",
+    "/work/nutella-b-ready"
   ]
 }
