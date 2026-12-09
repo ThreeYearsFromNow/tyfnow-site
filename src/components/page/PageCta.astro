@@ -1,0 +1,16 @@
+---
+// Closing call to action on inner pages (approved boards, 9 Dec 2026).
+import Hl from './Hl.astro';
+import site from '../../content/site.json';
+interface Props { heading: string; text: string }
+const { heading, text } = Astro.props;
+---
+<section class="container section cta" aria-labelledby="cta-heading">
+  <h2 id="cta-heading"><Hl text={heading} /></h2>
+  <p class="measure">{text}</p>
+  <div><a class="btn" href="/contact-us">{site.cta}</a></div>
+</section>
+<style>
+  .cta { padding-block: 96px; gap: 28px; }
+  h2 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.12; }
+</style>

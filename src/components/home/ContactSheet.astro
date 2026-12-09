@@ -3,10 +3,12 @@
 // each frame shows its number only.
 import home from '../../content/home.json';
 const { made } = home;
+const intro = made.intro ? made.intro.match(/^(.*)\[(.*)\](.*)$/) : null;
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <section class="container section" aria-labelledby="made-label">
   <h2 class="label" id="made-label">{made.label}</h2>
+  {intro && <p class="statement">{intro[1]}<span class="hl">{intro[2]}</span>{intro[3]}</p>}
   <ul class="sheet">
     {made.tiles.map((t, i) => (
       <li>
@@ -14,7 +16,6 @@ const pad = (n: number) => String(n).padStart(2, '0');
           <span class="frame"><span class="num" aria-hidden="true">{pad(i + 1)}</span></span>
           <span class="meta">
             <span class="name">{t.name}</span>
-            {t.group === 'tyfnow' ? <span class="tag hl">TYFNOW</span> : <span class="tag muted">Before TYFNOW</span>}
           </span>
         </a>
       </li>
@@ -23,13 +24,12 @@ const pad = (n: number) => String(n).padStart(2, '0');
   <p class="more"><a href={made.more.href}>{made.more.label}</a></p>
 </section>
 <style>
-  .sheet { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px 24px; }
+  .sheet { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 12px; }
   a { display: flex; flex-direction: column; gap: 8px; text-decoration: none; }
-  .frame { position: relative; aspect-ratio: 4 / 3; background: var(--ink-placeholder); display: block; }
+  .frame { position: relative; aspect-ratio: 436 / 384; /* live site tile */ background: var(--ink-placeholder); display: block; }
   a:hover .frame { outline: 1px solid var(--grey); }
   .num { position: absolute; left: 12px; top: 10px; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-label); color: var(--grey); }
-  .meta { display: flex; justify-content: space-between; gap: 12px; font-family: var(--font-mono); font-weight: 500; font-size: 14px; }
-  .tag.hl { padding: 1px 6px; }
+  .meta { display: flex; justify-content: space-between; gap: 12px; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-caption); color: var(--paper); }
   .more { margin: 0; }
   .more a { display: inline; font-size: var(--size-small); text-decoration: underline; }
   a:hover .name { text-decoration: underline; text-underline-offset: 4px; }

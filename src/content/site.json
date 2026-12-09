@@ -26,13 +26,28 @@
   "nav": [
     { "label": "Work", "href": "/work" },
     { "label": "Services", "href": "/services" },
-    { "label": "About", "href": "/about-us" },
-    { "label": "Contact", "href": "/contact-us" }
+    { "label": "About us", "href": "/about-us" },
+    { "label": "Contact us", "href": "/contact-us" }
   ],
   "navButton": { "label": "Get in touch", "href": "/contact-us" },
   "footerLinks": [
     { "label": "Privacy policy", "href": "/privacy-policy" },
-    { "label": "Cookies", "href": "/cookies" },
-    { "label": "Terms", "href": "/terms-conditions" }
-  ]
+    { "label": "Terms of use", "href": "/terms-conditions" }
+  ],
+  "_footerSeoNote": "Kept from the live Squarespace footer for search (Sherry, 9 Dec 2026).",
+  "footerSeo": [
+    { "label": "UK Branding studio", "href": "/contact-us" },
+    { "label": "UK Creative studio", "href": "/work" },
+    { "label": "UK Design studio", "href": "/services" },
+    { "label": "UK Branding agency", "href": "/about-us" },
+    { "label": "UK Marketing company", "href": "/" }
+  ],
+  "footerPages": [
+    { "label": "Work", "href": "/work" },
+    { "label": "Services", "href": "/services" },
+    { "label": "About us", "href": "/about-us" },
+    { "label": "Contact us", "href": "/contact-us" },
+    { "label": "Blog", "href": "/blog" }
+  ],
+  "cta": "Let's build something epic"
 }

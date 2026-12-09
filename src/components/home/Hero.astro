@@ -1,36 +1,42 @@
 ---
+// Hero: two sentences on two lines, centred and large, with the Conference
+// Badges before-and-after image full width underneath (Sherry, 8 Dec 2026,
+// after the live homepage). The image shows once its file is in public/.
+import { existsSync } from 'node:fs';
 import home from '../../content/home.json';
 const { hero } = home;
+const sub = hero.subline.match(/^(.*)\[(.*)\](.*)$/) ?? [hero.subline, hero.subline, '', ''];
+const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : null;
 ---
 <section id="hero" class="container hero">
   <div class="copy">
     <h1><span class="l1">{hero.headline}</span> <span class="l2">{hero.line2} <span class="hl">{hero.highlight}</span>{hero.end}</span></h1>
-    <p class="sub">{hero.subline}</p>
-    <p class="actions">
-      <a class="btn" href={hero.primary.href}>{hero.primary.label}</a>
-      <a href={hero.secondary.href}>{hero.secondary.label}</a>
-    </p>
+    <p class="sub"><span class="s1">{sub[1]}{sub[2] && <span class="hl">{sub[2]}</span>}{sub[3]}</span> <span class="s2">{hero.subline2}</span></p>
   </div>
-  <figure class="reel">
-    {hero.video
-      ? <video controls preload="none" playsinline poster={hero.video.poster} src={hero.video.src} aria-label={hero.video.label}></video>
-      : <div class="frame" role="img" aria-label="Showreel"></div>}
-    <figcaption><span>Showreel</span>{hero.video && <span>{hero.video.duration}</span>}</figcaption>
+  <figure class="feature">
+    <a href={hero.image.href} aria-label={img ? undefined : hero.image.alt}>
+      {img
+        ? <img src={img.src} alt={img.alt} width={img.width} height={img.height} fetchpriority="high" decoding="async" />
+        : <span class="frame"></span>}
+    </a>
+    <figcaption>{hero.image.caption}</figcaption>
   </figure>
 </section>
 <style>
-  .hero { padding-block: 72px 88px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+  .hero { padding-block: 72px 88px; display: flex; flex-direction: column; gap: 56px; }
   .hero:focus { outline: none; }
-  .copy { flex: 1.4 1 420px; display: flex; flex-direction: column; gap: 26px; align-items: flex-start; }
-  h1 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.25; }
-  .sub { margin: 0; color: var(--grey); }
-  .actions { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; margin: 0; }
-  .actions a:not(.btn) { font-size: var(--size-small); padding: 12px 0; }
-  .reel { flex: 1 1 380px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .copy { display: flex; flex-direction: column; gap: 28px; align-items: center; text-align: center; }
+  h1 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.15; }
+  .sub { margin: 0; color: var(--body-text); max-width: 46ch; }
+  /* Desktop: story + impression on line 1, the studio line on line 2 (Sherry, 9 Dec 2026). */
+  @media (min-width: 1024px) { .sub { max-width: none; } .s1, .s2 { display: block; } }
   .l1, .l2 { display: block; }
   /* Each sentence on its own line (Sherry, 8 Dec 2026); wraps only on small screens. */
-  @media (min-width: 1024px) { h1 { font-size: clamp(24px, 2.25vw, 30px); } .l1, .l2 { white-space: nowrap; } }
-  .frame { aspect-ratio: 16 / 9; background: var(--ink-placeholder); }
-  .reel video { width: 100%; aspect-ratio: 16 / 9; background: var(--ink-placeholder); }
-  figcaption { display: flex; justify-content: space-between; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-label); color: var(--grey); text-transform: uppercase; }
+  @media (min-width: 1024px) { .l1, .l2 { white-space: nowrap; } }
+  .feature { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .feature a { display: block; border-radius: 8px; overflow: hidden; }
+  .feature img { display: block; width: 100%; height: auto; }
+  .frame { display: block; aspect-ratio: 2400 / 1110; background: var(--ink-placeholder); }
+  .feature a:hover .frame, .feature a:hover img { opacity: 0.92; }
+  figcaption { font-family: var(--font-mono); font-weight: 500; font-size: var(--size-caption); color: var(--paper); }
 </style>

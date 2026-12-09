@@ -12,15 +12,18 @@ const path = Astro.url.pathname;
           <li><a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>{item.label}</a></li>
         ))}
       </ul>
-      <a class="btn" href={site.navButton.href}>{site.navButton.label}</a>
     </nav>
   </div>
 </header>
 <style>
   .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-block: 22px; }
-  .logo { font-family: var(--font-mono); font-weight: 500; font-size: 20px; text-decoration: none; }
-  nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; }
+  /* Logo about 210px wide on desktop, as on the live header (9 Dec 2026). */
+  .logo { font-family: var(--font-mono); font-weight: 500; font-size: 52px; text-decoration: none; }
+  @media (max-width: 767px) { .logo { font-size: 36px; } }
+  nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 28px; margin-left: auto; }
   ul { display: flex; flex-wrap: wrap; gap: 8px 28px; list-style: none; margin: 0; padding: 0; }
-  ul a { font-size: var(--size-small); text-decoration: none; padding: 12px 0; display: inline-block; }
-  ul a[aria-current='page'] { text-decoration: underline; text-decoration-color: var(--yellow); text-underline-offset: 6px; }
+  ul a { font-family: var(--font-sans); font-weight: 400; color: var(--paper); font-size: var(--size-small); text-decoration: none; padding: 12px 0; display: inline-block; }
+  /* Current page: yellow fill, black text (Sherry, 9 Dec 2026, as on the live site). */
+  ul a[aria-current='page'] { background: var(--yellow); color: var(--black); padding-inline: 6px; }
+  @media (max-width: 767px) { ul { gap: 8px 18px; } ul a[aria-current='page'] { margin-inline: -6px; } }
 </style>

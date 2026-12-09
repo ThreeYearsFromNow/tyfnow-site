@@ -1,0 +1,33 @@
+---
+// Contact (approved board Page_Contact, 9 Dec 2026): two columns, no hero section.
+import Base from '../layouts/Base.astro';
+import Hl from '../components/page/Hl.astro';
+import ContactForm from '../components/page/ContactForm.astro';
+import page from '../content/pages/contact.json';
+import site from '../content/site.json';
+---
+<Base title={page.seo.title} description={page.seo.description} inner>
+  <section class="container contact">
+    <div class="stack">
+      <h1><Hl text={page.title} /></h1>
+      <p>{page.text}</p>
+      <div class="write">
+        <p class="eyebrow">{page.writeLabel}</p>
+        <a class="mail" href={`mailto:${site.email}`}>{site.email}</a>
+        <p class="small">{page.reply}</p>
+      </div>
+    </div>
+    <ContactForm id="contact" phone />
+  </section>
+</Base>
+<style>
+  .contact { padding-block: 96px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: start; }
+  @media (max-width: 900px) { .contact { grid-template-columns: 1fr; gap: 48px; padding-block: 56px; } }
+  .stack { display: flex; flex-direction: column; gap: 28px; }
+  h1 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.12; }
+  p { margin: 0; }
+  .write { display: flex; flex-direction: column; gap: 10px; }
+  .eyebrow { font-size: 15px; color: var(--grey); }
+  .mail { color: var(--paper); text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 5px; overflow-wrap: anywhere; }
+  .small { font-size: 15px; color: var(--grey); }
+</style>

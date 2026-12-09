@@ -1,0 +1,115 @@
+---
+// Services (approved board Page_Services, 9 Dec 2026).
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/page/PageHero.astro';
+import Hl from '../components/page/Hl.astro';
+import ContactForm from '../components/page/ContactForm.astro';
+import page from '../content/pages/services.json';
+const pad = (n: number) => String(n).padStart(2, '0');
+const q = page.quotes.items;
+---
+<Base title={page.seo.title} description={page.seo.description} inner>
+  {q.length > 1 && <script slot="head" is:inline src="/quotes.js" defer></script>}
+  <PageHero title={page.title} lead={page.lead}>
+    <div class="slot wide" role="img" aria-label={page.heroImage}><span>{page.heroImage}</span></div>
+    <p class="eyebrow">{page.logosLabel}</p>
+    <ul class="logos">{page.logos.map((l) => <li>{l}</li>)}</ul>
+  </PageHero>
+
+  <section class="container section" aria-labelledby="wwd">
+    <h2 class="label" id="wwd">{page.whatWeDo.heading}</h2>
+    <div class="cols">
+      <div class="stack">
+        <p class="measure"><Hl text={page.whatWeDo.text} /></p>
+        <div class="acc">
+          {page.whatWeDo.items.map((it, i) => (
+            <details open={i === 0}>
+              <summary>{it.title}<span class="pm" aria-hidden="true"></span></summary>
+              <div class="panel">
+                {it.paragraphs.map((p) => <p>{p}</p>)}
+                {it.covers.length > 0 && <Fragment><p class="covers">What this covers</p><ul>{it.covers.map((c) => <li>{c}</li>)}</ul></Fragment>}
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+      <div class="slot tall" role="img" aria-label="Project photo to come"><span>Project photo</span></div>
+    </div>
+  </section>
+
+  <section class="container section" aria-labelledby="hww">
+    <h2 class="label" id="hww">{page.howWeWork.heading}</h2>
+    <ol class="steps">
+      {page.howWeWork.steps.map((s, i) => (
+        <li><span class="n">{pad(i + 1)}</span><h3>{s.title}</h3><p>{s.text}</p></li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="container section quotes" aria-label={page.quotes.label} data-quotes>
+    {q.map((item, i) => (
+      <figure hidden={i > 0}>
+        <p class="eyebrow">{page.quotes.label}{q.length > 1 && ` · ${i + 1} of ${q.length}`}</p>
+        <blockquote><p><Hl text={item.text} /></p></blockquote>
+        <figcaption>{item.name}, {item.role}</figcaption>
+      </figure>
+    ))}
+    {q.length > 1 && (
+      <div class="arrows">
+        <button type="button" data-prev aria-label="Previous quote">←</button>
+        <button type="button" data-next aria-label="Next quote">→</button>
+      </div>
+    )}
+  </section>
+
+  <section class="container section" aria-labelledby="help">
+    <div class="cols">
+      <div class="stack">
+        <h2 class="label" id="help">{page.help.heading}</h2>
+        <p><Hl text={page.help.text} /></p>
+      </div>
+      <ContactForm id="services" />
+    </div>
+  </section>
+</Base>
+<style>
+  .eyebrow { margin: 0; font-size: 15px; color: var(--grey); }
+  .slot { background: var(--ink-placeholder); display: flex; align-items: flex-end; padding: 14px 16px; }
+  .slot span { font-size: 15px; color: var(--grey); }
+  .wide { aspect-ratio: 21 / 9; margin-top: 20px; }
+  .tall { aspect-ratio: 3 / 4; }
+  .logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: 16px; }
+  .logos li { font-family: var(--font-sans); font-weight: 600; font-size: 18px; color: var(--paper); text-align: center; padding-block: 14px; border-top: 1px solid var(--rule); }
+  @media (max-width: 767px) { .logos { grid-template-columns: repeat(4, 1fr); } .logos li { font-size: 15px; } }
+  .cols { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+  @media (max-width: 900px) { .cols { grid-template-columns: 1fr; } }
+  .stack { display: flex; flex-direction: column; gap: 28px; }
+  .acc details { border-top: 1px solid #4a4b4e; }
+  .acc details:last-child { border-bottom: 1px solid #4a4b4e; }
+  summary { list-style: none; cursor: pointer; min-height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 16px; color: var(--paper); }
+  summary::-webkit-details-marker { display: none; }
+  .pm { position: relative; width: 16px; height: 16px; flex: none; }
+  .pm::before, .pm::after { content: ''; position: absolute; background: var(--paper); }
+  .pm::before { left: 0; right: 0; top: 7px; height: 2px; }
+  .pm::after { top: 0; bottom: 0; left: 7px; width: 2px; }
+  details[open] .pm::after { display: none; }
+  .panel { padding-bottom: 28px; font-size: var(--size-caption); }
+  .panel p { margin: 0 0 16px; }
+  .covers { color: var(--paper); }
+  .panel ul { margin: 0; padding-left: 1.2em; }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  @media (max-width: 1000px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .steps { grid-template-columns: 1fr; } }
+  .steps li { border-top: 2px solid var(--paper); padding-top: 18px; display: flex; flex-direction: column; gap: 10px; }
+  .n { font-size: 15px; color: var(--grey); }
+  .steps h3 { margin: 0; font-weight: 500; font-size: var(--size-body); }
+  .steps p { margin: 0; font-size: var(--size-caption); }
+  figure { margin: 0; display: flex; flex-direction: column; gap: 24px; }
+  figure[hidden] { display: none; }
+  blockquote { margin: 0; }
+  blockquote p { margin: 0; font-size: clamp(26px, 3vw, 40px); line-height: 1.25; color: var(--paper); max-width: 1000px; }
+  figcaption { font-size: var(--size-caption); }
+  .arrows { display: flex; gap: 12px; }
+  .arrows button { width: 52px; height: 52px; border: 0; background: var(--paper); color: var(--black); font-size: 22px; cursor: pointer; }
+  .arrows button:hover { background: var(--yellow); }
+</style>

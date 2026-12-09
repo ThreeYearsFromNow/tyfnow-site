@@ -21,20 +21,21 @@
     "close": "Make it [epic]"
   },
   "hero": {
-    "headline": "You run the business.",
+    "headline": "Operate like a lean business.",
     "highlight": "brand",
-    "subline": "Three Years From Now is a design-based growth studio. We connect every place customers find you. Different scenes, different platforms, the same story.",
-    "primary": {
-      "label": "Let's build something epic",
-      "href": "/contact-us"
-    },
-    "secondary": {
-      "label": "See the work",
-      "href": "/work"
-    },
+    "subline": "Every business has a story. Every customer leaves with an [impression].",
     "video": null,
-    "line2": "We make it show up like a",
-    "end": "."
+    "line2": "Show up like a memorable",
+    "end": ".",
+    "image": {
+      "src": "/images/home/conference-badges-logo-rebrand-before-after.webp",
+      "alt": "Conference Badges logo rebrand by Three Years From Now: the old logo before and the new logo after",
+      "href": "/work/conference-badges-branding",
+      "width": 2400,
+      "height": 1110,
+      "caption": "Conference Badges branding"
+    },
+    "subline2": "We're a design-based growth studio that makes them match."
   },
   "made": {
     "label": "What we've made",
@@ -58,7 +59,8 @@
     "more": {
       "label": "See all the work",
       "href": "/work"
-    }
+    },
+    "intro": "Other business owners' stories. Some became [brands]. Some are just getting started."
   },
   "whatWeDo": {
     "label": "What we do",
@@ -107,7 +109,7 @@
     "highlight": "epic",
     "text": "An honest assessment. No hard sell. No long discovery call.",
     "button": {
-      "label": "Tell us what's not working",
+      "label": "Let's build something epic",
       "href": "/contact-us"
     }
   }

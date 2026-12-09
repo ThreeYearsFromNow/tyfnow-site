@@ -1,0 +1,27 @@
+{
+  "seo": {
+    "title": "Work | Three Years From Now",
+    "description": "Branding, websites and growth work from the Three Years From Now team, across business owners, brands and organisations in the UK and beyond."
+  },
+  "title": "Work",
+  "lead": "A small selection of work we think is great. It shows the thinking, craft and [experience] behind everything we do and have done.",
+  "projectsHeading": "Projects",
+  "projects": [
+    { "name": "Conference Badges", "slug": "conference-badges" },
+    { "name": "Kids clubs", "slug": "kids-clubs" },
+    { "name": "Velvis", "slug": "velvis" },
+    { "name": "NESO", "slug": "neso" },
+    { "name": "Sporthopod", "slug": "sporthopod" },
+    { "name": "Wetha App", "slug": "wetha-app" },
+    { "name": "TodayTix Group", "slug": "todaytixgroup" },
+    { "name": "IKEA Space Solutions", "slug": "spacesolutionsikea" },
+    { "name": "Siemens", "slug": "siemens" },
+    { "name": "Huawei", "slug": "huawei" },
+    { "name": "McCarthy Stone", "slug": "mccarthy-stone" },
+    { "name": "Nutella B-ready", "slug": "nutella-b-ready" }
+  ],
+  "cta": {
+    "heading": "Your project could be [next]",
+    "text": "Tell us what is not working. We will come back within 48 hours with an honest view of where to start."
+  }
+}
