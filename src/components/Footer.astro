@@ -35,7 +35,9 @@ const icons: Record<string, string> = {
   </div>
 </footer>
 <style>
-  .site-footer { background: var(--ink); border-top: 1px solid var(--rule); color: var(--body-text); font-family: var(--font-sans); font-size: 15px; line-height: 1.5; }
+  .site-footer { background: var(--ink); border-top: 1px solid var(--rule); color: var(--body-text); font-family: var(--font-mono); font-weight: 500; font-size: var(--size-body); line-height: 1.5; }
+  /* Footer copy matches the body copy; one step down on mid-size screens (Sherry, 9 Dec 2026). */
+  @media (min-width: 768px) and (max-width: 1279px) { .site-footer { font-size: 18px; } }
   .grid { padding-block: 40px 48px; display: grid; gap: 28px 40px; grid-template-columns: 1fr; }
   /* UK column, pages column and icons sit together on the far right (Sherry, 9 Dec 2026). */
   @media (min-width: 768px) { .grid { grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 28px 56px; } }
@@ -43,8 +45,8 @@ const icons: Record<string, string> = {
   p { margin: 0; }
   a { color: var(--paper); text-decoration: none; display: inline-block; padding: 4px 0; }
   a:hover { color: var(--yellow); }
-  .email { font-family: var(--font-mono); font-weight: 500; font-size: 17px; text-decoration: underline; text-decoration-color: var(--yellow); text-underline-offset: 4px; margin-bottom: 8px; }
-  .inline { display: flex; flex-wrap: wrap; gap: 0 14px; list-style: none; margin: 8px 0 0; padding: 0; }
+  .email { text-decoration: underline; text-decoration-color: var(--yellow); text-underline-offset: 4px; margin-bottom: 8px; }
+  .inline { display: flex; flex-wrap: nowrap; gap: 0 18px; white-space: nowrap; list-style: none; margin: 8px 0 0; padding: 0; }
   .social { flex-direction: row; gap: 16px; }
   @media (min-width: 768px) { .social { justify-content: flex-end; } }
   .social a { padding: 10px 0; }
