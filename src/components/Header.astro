@@ -21,5 +21,6 @@ const path = Astro.url.pathname;
   nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 28px; margin-left: auto; }
   ul { display: flex; flex-wrap: wrap; gap: 8px 28px; list-style: none; margin: 0; padding: 0; }
   ul a { font-family: var(--font-sans); font-weight: 400; color: var(--paper); font-size: var(--size-small); text-decoration: none; padding: 12px 0; display: inline-block; }
-  ul a[aria-current='page'] { text-decoration: underline; text-decoration-color: var(--yellow); text-underline-offset: 6px; }
+  /* Current page: yellow fill, black text (Sherry, 9 Dec 2026, as on the live site). */
+  ul a[aria-current='page'] { background: var(--yellow); color: var(--black); padding-inline: 6px; }
 </style>
