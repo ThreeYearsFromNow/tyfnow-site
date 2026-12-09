@@ -36,3 +36,5 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 - 9 Dec 2026: the splash speaks of the road from now to three years from now (we take you through the vision), not of starting in three years.
 - 9 Dec 2026: no TYFNOW tag on the homepage thumbnails; the name only.
 - 9 Dec 2026: the copy can use light film language (vision, chapters, scenes). Documentary style is the way we deliver it.
+- 9 Dec 2026: the splash goes back to "How will your business run? / brand be seen? / story unfold?" and "Make it epic". "Becoming" is liked but that version was not it.
+- 9 Dec 2026: never say on the site that we work like a film or use film as the method; only allude to it (vision, story, scenes). Hero button is "Let's build something epic". The work section opens with a short line about other business owners' stories.
