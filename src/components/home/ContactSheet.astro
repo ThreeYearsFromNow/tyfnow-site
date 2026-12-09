@@ -3,12 +3,12 @@
 // each frame shows its number only.
 import home from '../../content/home.json';
 const { made } = home;
-const intro = made.intro ? made.intro.match(/^(.*)\[(.*)\](.*)$/) : null;
+import Hl from '../page/Hl.astro';
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <section class="container section" aria-labelledby="made-label">
   <h2 class="label" id="made-label">{made.label}</h2>
-  {intro && <p class="statement">{intro[1]}<span class="hl">{intro[2]}</span>{intro[3]}</p>}
+  {made.intro && <p class="statement"><Hl text={made.intro} /></p>}
   <ul class="sheet">
     {made.tiles.map((t, i) => (
       <li>
