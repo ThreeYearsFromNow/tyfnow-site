@@ -26,3 +26,4 @@ Newest first. Rough hours per stage.
 - 9 Dec 2026: saved headline back (Operate like a business. / Show up like a brand.), filmic sub-line, hero button removed, splash rewritten as "What is your business / brand / story becoming?" closing "Let's go and see", TYFNOW tags off the thumbnails. Options in /mnt/project-files/website-rebuild/splash-and-hero-copy-v2.md. Roughly 0.5h.
 - 9 Dec 2026: splash back to the run / be seen / unfold version; hero sub-line without film wording; hero button Let's build something epic; work section intro line. Roughly 0.3h.
 - 9 Dec 2026: hero sub-line split over two lines on desktop, hero button removed. 0.1h.
+- 9 Dec 2026: Conference Badges before/after image from Sherry in the hero (2400px WebP, 32 KB; original PNG kept in assets-source/, not served). 0.1h.
