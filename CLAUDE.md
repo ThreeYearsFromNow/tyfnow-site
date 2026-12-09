@@ -32,3 +32,7 @@ Sherry owns this repo. These rules come from the brief and from Sherry's correct
 - 8 Dec 2026: the TYF NOW logo loops, in the header and on the splash: the cursor blinks, then NOW deletes and retypes, as on the live site.
 - 8 Dec 2026: the hero is centred and large (up to 56px), with the Conference Badges before-and-after image full width under it, as on the live homepage. Sizes follow the live site: 1214px content width, bigger type and grid, header logo at the live size.
 - 8 Dec 2026: the splash logo is still. Only the header logo on the site moves.
+- 9 Dec 2026: the hero headline is the saved one again: "Operate like a business." / "Show up like a brand." (two lines, full stops). The "Let's build something epic" hero button is gone; the hero has one button, "See others' stories".
+- 9 Dec 2026: the splash speaks of the road from now to three years from now (we take you through the vision), not of starting in three years.
+- 9 Dec 2026: no TYFNOW tag on the homepage thumbnails; the name only.
+- 9 Dec 2026: the copy can use light film language (vision, chapters, scenes). Documentary style is the way we deliver it.

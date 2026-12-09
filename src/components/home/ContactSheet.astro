@@ -14,7 +14,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
           <span class="frame"><span class="num" aria-hidden="true">{pad(i + 1)}</span></span>
           <span class="meta">
             <span class="name">{t.name}</span>
-            {t.group === 'tyfnow' ? <span class="tag hl">TYFNOW</span> : <span class="tag muted">Before TYFNOW</span>}
+            {t.group !== 'tyfnow' && <span class="tag muted">Before TYFNOW</span>}
           </span>
         </a>
       </li>
