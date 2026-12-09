@@ -1,0 +1,51 @@
+---
+// About (approved board Page_About, 9 Dec 2026).
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/page/PageHero.astro';
+import PageCta from '../components/page/PageCta.astro';
+import Hl from '../components/page/Hl.astro';
+import page from '../content/pages/about.json';
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+<Base title={page.seo.title} description={page.seo.description} inner>
+  <PageHero title={page.title} lead={page.lead} />
+  <section class="container section" aria-labelledby="approach">
+    <h2 class="label" id="approach">{page.approach.heading}</h2>
+    <ol class="grid4">
+      {page.approach.items.map((t, i) => <li><span class="n">{pad(i + 1)}</span><p>{t}</p></li>)}
+    </ol>
+  </section>
+  <section class="container section" aria-labelledby="values">
+    <h2 class="label" id="values">{page.values.heading}</h2>
+    <ul class="grid4 cards">
+      {page.values.items.map((v) => <li><h3>{v.title}</h3><p>{v.text}</p></li>)}
+    </ul>
+  </section>
+  <section class="container section" aria-labelledby="story">
+    <div class="cols">
+      <div class="slot" role="img" aria-label="Founder photo to come"><span>Founder photo</span></div>
+      <div class="stack">
+        <h2 class="label" id="story">{page.story.heading}</h2>
+        {page.story.paragraphs.map((p) => <p><Hl text={p} /></p>)}
+      </div>
+    </div>
+  </section>
+  <PageCta heading={page.cta.heading} text={page.cta.text} />
+</Base>
+<style>
+  .grid4 { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  @media (max-width: 1000px) { .grid4 { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .grid4 { grid-template-columns: 1fr; } }
+  .grid4 li { display: flex; flex-direction: column; gap: 12px; }
+  .grid4 p { margin: 0; font-size: var(--size-caption); color: var(--paper); }
+  .n { font-size: 15px; color: var(--grey); border-top: 2px solid var(--paper); padding-top: 18px; }
+  .cards li { background: var(--ink-raised); padding: 28px; }
+  .cards h3 { margin: 0; font-weight: 500; font-size: var(--size-body); }
+  .cards p { color: var(--body-text); }
+  .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 56px; align-items: start; }
+  @media (max-width: 900px) { .cols { grid-template-columns: 1fr; } }
+  .stack { display: flex; flex-direction: column; gap: 24px; }
+  .stack p { margin: 0; }
+  .slot { aspect-ratio: 4 / 5; background: var(--ink-placeholder); display: flex; align-items: flex-end; padding: 14px 16px; }
+  .slot span { font-size: 15px; color: var(--grey); }
+</style>

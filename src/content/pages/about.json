@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "About us | Three Years From Now",
+    "description": "A small UK growth studio that gets in and gets things done: brand, websites, SEO, content and social, worked through one problem at a time."
+  },
+  "title": "Who we are",
+  "lead": "A small growth studio that gets in and gets things done. Brand, websites, SEO, content and social: we've lived and practised all of it, and we work through whatever is holding you back until it [isn't].",
+  "approach": {
+    "heading": "Our approach",
+    "items": [
+      "You know what's broken. We fix it. Then we move to the next thing.",
+      "No 12-month strategies. No workshops to find your why. Just progress: visible, measurable, real.",
+      "We start where it hurts most. The thing that's been on your list for months. That's week one.",
+      "One fix leads to the next. Momentum builds. Things start moving without you pushing constantly."
+    ]
+  },
+  "values": {
+    "heading": "Our values",
+    "items": [
+      { "title": "Forward", "text": "Standing still isn't an option. Every week, something moves. Progress over perfection." },
+      { "title": "Honest", "text": "We'll tell you what's broken, whether we can help, and if we can't, who can." },
+      { "title": "In it", "text": "We don't hand over a strategy and disappear. We stay close and do the work alongside you." },
+      { "title": "Simple", "text": "No jargon. No unnecessary complexity. Clear problems, clear fixes, clear progress." }
+    ]
+  },
+  "story": {
+    "heading": "Our story",
+    "paragraphs": [
+      "TYFNOW started in 2025, during the hardest year of one founder's life. No grand vision. No business plan. Just a need to build when everything else was falling apart. One problem fixed, then the next.",
+      "That is still how we [work].",
+      "Everyone here has been through something that changed how they see challenges. We believe small, positive actions are the only direction forward. Whether you're scaling or rebuilding, we've been there."
+    ]
+  },
+  "cta": {
+    "heading": "Ready to [move]?",
+    "text": "Tell us the thing that has been on your list for months. That is where we start."
+  }
+}

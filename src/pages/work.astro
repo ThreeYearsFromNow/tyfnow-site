@@ -1,0 +1,40 @@
+---
+// Work index (approved board Page_Work, 9 Dec 2026). Tiles show the image and
+// the project name only: no studio tag, no "Before TYFNOW" tag, no category.
+// The work is presented as the team's experience, never claimed as TYFNOW projects.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/page/PageHero.astro';
+import PageCta from '../components/page/PageCta.astro';
+import page from '../content/pages/work.json';
+---
+<Base title={page.seo.title} description={page.seo.description} inner>
+  <PageHero title={page.title} lead={page.lead} />
+  <section class="container section" aria-labelledby="projects-label">
+    <div class="head">
+      <h2 class="label" id="projects-label">{page.projectsHeading}</h2>
+      <p class="eyebrow">{page.projects.length} projects</p>
+    </div>
+    <ul class="grid">
+      {page.projects.map((p) => (
+        <li>
+          <a href={`/work/${p.slug}`}>
+            <span class="frame" aria-hidden="true"></span>
+            <span class="name">{p.name}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+  <PageCta heading={page.cta.heading} text={page.cta.text} />
+</Base>
+<style>
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .eyebrow { margin: 0; font-size: 15px; color: var(--grey); }
+  .grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 48px 32px; }
+  @media (max-width: 400px) { .grid { grid-template-columns: 1fr; } }
+  a { display: flex; flex-direction: column; gap: 14px; text-decoration: none; }
+  .frame { display: block; aspect-ratio: 1 / 1; background: var(--ink-placeholder); }
+  a:hover .frame { outline: 1px solid var(--grey); }
+  .name { color: var(--paper); font-size: var(--size-caption); }
+  a:hover .name { text-decoration: underline; text-underline-offset: 4px; }
+</style>
