@@ -46,8 +46,8 @@ const close = parts(intro.close);
   .splash:focus { outline: none; }
   :global(html.no-splash) .splash, .splash[hidden] { display: none; }
   .bar, .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px var(--gutter); }
-  .mark { font-family: var(--font-mono); font-weight: 500; font-size: 32px; }
-  @media (max-width: 767px) { .mark { font-size: 24px; } }
+  .mark { font-family: var(--font-mono); font-weight: 500; font-size: 52px; }
+  @media (max-width: 767px) { .mark { font-size: 36px; } }
   .link { background: none; border: 0; color: var(--paper); font: inherit; font-size: 17px; padding: 12px 0; text-decoration: underline; cursor: pointer; }
   .link:hover { color: var(--grey); }
   button.btn { border-top: 0; border-right: 0; border-bottom: 0; cursor: pointer; font-size: 22px; padding: 16px 26px; min-height: 0; }
@@ -68,7 +68,8 @@ const close = parts(intro.close);
   .actions.wait { opacity: 0; transform: translateY(8px); }
   /* One line only: a wrap when the web font swaps in would shift the stage. */
   .foot { font-size: 14px; color: var(--grey); white-space: nowrap; overflow: hidden; height: 64px; }
-  .bar { height: 80px; }
+  .bar { height: 104px; }
+  @media (max-width: 767px) { .bar { height: 80px; } }
   @media (max-width: 479px) { .foot span:last-child { display: none; } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
 </style>
