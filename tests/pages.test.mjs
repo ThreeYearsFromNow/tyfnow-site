@@ -36,7 +36,7 @@ for (const file of pages) {
   test(`${page}: headlines never end with a full stop`, () => {
     // Exception (CLAUDE.md): the homepage hero h1 is two full sentences.
     for (const [, inner] of all(html, /<h[1-3][^>]*>([\s\S]*?)<\/h[1-3]>/g)) {
-      if (/^\/?index\.html$/.test(page) && /^Operate like a lean business\./.test(text(inner))) continue;
+      if (/^\/?index\.html$/.test(page) && /^You run the business\./.test(text(inner))) continue;
       assert.ok(!text(inner).endsWith('.'), `headline ends with a full stop: "${text(inner)}"`);
     }
   });
