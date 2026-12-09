@@ -86,8 +86,10 @@
         t += (L - keep) * DEL + 300;
       } else t += 900;
     });
-    at(t, function () { moveCursor(closeTarget); });
+    // The cursor hides while "Make it epic" types, then blinks after the last word (live site, 9 Dec 2026).
+    at(t, function () { cur.classList.remove('on'); moveCursor(closeTarget); });
     t = type(closeTarget, closeLine, 0, t);
+    at(t, function () { cur.classList.add('on'); });
     at(t + 500, function () { actions.classList.remove('wait'); });
   });
 })();
