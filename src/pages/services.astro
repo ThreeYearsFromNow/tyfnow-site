@@ -9,7 +9,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
 const q = page.quotes.items;
 ---
 <Base title={page.seo.title} description={page.seo.description} inner>
-  {q.length > 1 && <script slot="head" src="/quotes.js" defer></script>}
+  {q.length > 1 && <script slot="head" is:inline src="/quotes.js" defer></script>}
   <PageHero title={page.title} lead={page.lead}>
     <div class="slot wide" role="img" aria-label={page.heroImage}><span>{page.heroImage}</span></div>
     <p class="eyebrow">{page.logosLabel}</p>
@@ -26,7 +26,7 @@ const q = page.quotes.items;
             <details open={i === 0}>
               <summary>{it.title}<span class="pm" aria-hidden="true"></span></summary>
               <div class="panel">
-                {it.paragraphs.length ? it.paragraphs.map((p) => <p>{p}</p>) : <p class="muted">Copy to come.</p>}
+                {it.paragraphs.map((p) => <p>{p}</p>)}
                 {it.covers.length > 0 && <Fragment><p class="covers">What this covers</p><ul>{it.covers.map((c) => <li>{c}</li>)}</ul></Fragment>}
               </div>
             </details>
@@ -105,6 +105,7 @@ const q = page.quotes.items;
   .steps h3 { margin: 0; font-weight: 500; font-size: var(--size-body); }
   .steps p { margin: 0; font-size: var(--size-caption); }
   figure { margin: 0; display: flex; flex-direction: column; gap: 24px; }
+  figure[hidden] { display: none; }
   blockquote { margin: 0; }
   blockquote p { margin: 0; font-size: clamp(26px, 3vw, 40px); line-height: 1.25; color: var(--paper); max-width: 1000px; }
   figcaption { font-size: var(--size-caption); }

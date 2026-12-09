@@ -7,7 +7,15 @@
   "lead": "We're a small UK studio for branding, website design and growth marketing, for businesses that have outgrown doing it themselves. We limit how many clients we take on. Not because we're precious, but because the alternative is [mediocre].",
   "heroImage": "London, Millennium Bridge",
   "logosLabel": "We have worked with",
-  "logos": ["TodayTix", "Huawei", "UNICEF", "IKEA", "Siemens", "Barclays", "Fiat"],
+  "logos": [
+    "TodayTix",
+    "Huawei",
+    "UNICEF",
+    "IKEA",
+    "Siemens",
+    "Barclays",
+    "Fiat"
+  ],
   "whatWeDo": {
     "heading": "What we do",
     "text": "We work across three areas: branding, websites and growth marketing. Most clients need more than one, [just not all at once]. We start with what is costing you most in time, missed opportunities or credibility, and work through your list from there.",
@@ -16,27 +24,84 @@
         "title": "Branding",
         "paragraphs": [
           "Your brand is either working for you or against you. If clients can't tell what you do, why you're different, or why they should trust you, the brand is the problem, not your sales process.",
-          "We build brand identities that give your business a clear voice and a consistent presence: visual identity, positioning, messaging, and guidelines your team can actually use."
+          "We build brand identities that give your business a clear voice and a consistent presence: visual identity, positioning, messaging, and guidelines your team can actually use.",
+          "This is where most of our clients start, because everything downstream such as your website, your content and your proposals get easier once the brand is right."
         ],
-        "covers": ["Brand strategy and positioning", "Logo and visual identity", "Brand guidelines", "Messaging and tone of voice"]
+        "covers": [
+          "Brand strategy and positioning",
+          "Logo and visual identity",
+          "Brand guidelines",
+          "Messaging frameworks and tone of voice"
+        ]
       },
-      { "title": "Website design", "paragraphs": [], "covers": [] },
-      { "title": "Growth marketing", "paragraphs": [], "covers": [] }
+      {
+        "title": "Website design",
+        "paragraphs": [
+          "Most small business websites have the same problem: they were built once and never touched again. They look dated, they don't explain the offer clearly, and they don't convert visitors into enquiries.",
+          "We design and build clean, fast, mobile-optimised websites that are written to do a job. Not just to look good in a portfolio.",
+          "If your current site is embarrassing you in front of potential clients, that's week one."
+        ],
+        "covers": [
+          "Website design and build",
+          "Copywriting for web",
+          "SEO foundations",
+          "Mobile optimisation"
+        ]
+      },
+      {
+        "title": "Growth marketing",
+        "paragraphs": [
+          "This is the ongoing work that keeps a business visible and growing. Content that brings people in. SEO that compounds over time. LinkedIn that builds authority rather than just broadcasting into the void.",
+          "We handle this for clients on a retained basis, typically once the brand and website are in place. It's the layer that turns a credible presence into a consistent pipeline."
+        ],
+        "covers": [
+          "SEO strategy and implementation",
+          "Content creation and strategy",
+          "LinkedIn content and management",
+          "Email marketing"
+        ]
+      }
     ]
   },
   "howWeWork": {
     "heading": "How we work",
     "steps": [
-      { "title": "Plan with purpose", "text": "Together, we outline a path forward that's realistic, strategic, and built around what you need." },
-      { "title": "Start with the quick wins", "text": "We begin where it hurts most. That's week one. Everything after builds on a foundation that's already working." },
-      { "title": "Collaborate openly", "text": "You're part of the process. Communication stays open and decisions are shared. No black boxes, no surprises." },
-      { "title": "No outsourcing", "text": "You talk to the people actually doing the work. We don't hand over and disappear." }
+      {
+        "title": "Plan with purpose",
+        "text": "Together, we outline a path forward that's realistic, strategic, and built around what you need."
+      },
+      {
+        "title": "Start with the quick wins",
+        "text": "We begin where it hurts most. That's week one. Everything after builds on a foundation that's already working."
+      },
+      {
+        "title": "Collaborate openly",
+        "text": "You're part of the process. Communication stays open and decisions are shared. No black boxes, no surprises."
+      },
+      {
+        "title": "No outsourcing",
+        "text": "You talk to the people actually doing the work. We don't hand over and disappear."
+      }
     ]
   },
   "quotes": {
     "label": "What clients say",
     "items": [
-      { "text": "Great service from day one and we are [still working] with TYFNOW.", "name": "Shabz M.", "role": "CEO at Sporthopod" }
+      {
+        "text": "Creative, reliable, and [genuinely passionate] about what they do.",
+        "name": "Amy D.",
+        "role": "Founder of Sundays and Sundays"
+      },
+      {
+        "text": "Great service from day one and we are [still working] with TYFNOW.",
+        "name": "Shabz M.",
+        "role": "CEO at Sporthopod"
+      },
+      {
+        "text": "Their attention to detail and commitment to quality truly stood out. We've already [recommended] them to others.",
+        "name": "Kate G.",
+        "role": "Founder of Whitstable Art Therapy"
+      }
     ]
   },
   "help": {
