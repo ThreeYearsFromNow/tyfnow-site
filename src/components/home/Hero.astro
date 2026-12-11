@@ -1,7 +1,6 @@
 ---
-// Hero: two sentences on two lines, centred and large, with the Conference
-// Badges before-and-after image full width underneath (Sherry, 8 Dec 2026,
-// after the live homepage). The image shows once its file is in public/.
+// Hero: two sentences on two lines, centred and large, with The Badge Scanner
+// app before-and-after image full width underneath (live homepage, 11 Dec 2026). The image shows once its file is in public/.
 import { existsSync } from 'node:fs';
 import home from '../../content/home.json';
 const { hero } = home;
@@ -11,7 +10,7 @@ const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : n
 <section id="hero" class="container hero">
   <div class="copy">
     <h1><span class="l1">{hero.headline}</span> <span class="l2">{hero.line2} <span class="hl">{hero.highlight}</span>{hero.end}</span></h1>
-    <p class="sub"><span class="s1">{sub[1]}{sub[2] && <span class="hl">{sub[2]}</span>}{sub[3]}</span> <span class="s2">{hero.subline2}</span></p>
+    <p class="sub"><span class="s1">{sub[1]}{sub[2] && <span class="hl">{sub[2]}</span>}{sub[3]}</span> {hero.subline2 && <span class="s2">{hero.subline2}</span>}</p>
   </div>
   <figure class="feature">
     <a href={hero.image.href} aria-label={img ? undefined : hero.image.alt}>
@@ -28,13 +27,11 @@ const img = hero.image && existsSync(`public${hero.image.src}`) ? hero.image : n
   .copy { display: flex; flex-direction: column; gap: 28px; align-items: center; text-align: center; }
   h1 { margin: 0; font-family: var(--font-mono); font-weight: 500; font-size: var(--size-h1); line-height: 1.15; }
   .sub { margin: 0; color: var(--body-text); max-width: 46ch; }
-  /* Desktop: story + impression on line 1, the studio line on line 2 (Sherry, 9 Dec 2026). */
-  @media (min-width: 1024px) { .sub { max-width: none; } .s1, .s2 { display: block; } }
   .l1, .l2 { display: block; }
   /* Each sentence on its own line (Sherry, 8 Dec 2026); wraps only on small screens. */
   @media (min-width: 1024px) { .l1, .l2 { white-space: nowrap; } }
   .feature { margin: 0; display: flex; flex-direction: column; gap: 10px; }
-  .feature a { display: block; border-radius: 8px; overflow: hidden; }
+  .feature a { display: block; border-radius: 16px; overflow: hidden; }
   .feature img { display: block; width: 100%; height: auto; }
   .frame { display: block; aspect-ratio: 2400 / 1110; background: var(--ink-placeholder); }
   .feature a:hover .frame, .feature a:hover img { opacity: 0.92; }

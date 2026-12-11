@@ -28,3 +28,5 @@ Newest first. Rough hours per stage.
 - 9 Dec 2026: hero sub-line split over two lines on desktop, hero button removed. 0.1h.
 - 9 Dec 2026: Conference Badges before/after image from Sherry in the hero (2400px WebP, 32 KB; original PNG kept in assets-source/, not served). 0.1h.
 - 9 Dec 2026, Stage 3 (branch stage-3-inner-pages): Work, Services, About us and Contact us built from the approved boards. Shared PageHero, PageCta, ContactForm and Hl components; copy in src/content/pages/*.json. Work tiles are image and name only; the "Before TYFNOW" tag is gone from the homepage tiles. Image slots, client logos and two Services accordion panels are placeholders until assets and copy arrive. The forms render but do not send yet (Stage 4: Turnstile, server checks, Resend, nothing stored). Inner-page body 17px on phones; the phone nav keeps Contact us on one line. Tests pass. Roughly 1h.
+
+- 11 Dec 2026: homepage hero mirrors live: The Badge Scanner app before/after image (16px corners, alt text, link, caption) and the live sub-line. ~0.5h.
