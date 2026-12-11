@@ -23,19 +23,19 @@
   "hero": {
     "headline": "You run the business.",
     "highlight": "brand",
-    "subline": "Every business has a story. Every customer leaves with an [impression].",
+    "subline": "Three Years From Now is a design-based growth studio. We connect every place customers find you. Different scenes, different platforms, the same story.",
     "video": null,
     "line2": "We turn it into a",
     "end": ".",
     "image": {
-      "src": "/images/home/conference-badges-logo-rebrand-before-after.webp",
-      "alt": "Conference Badges logo rebrand by Three Years From Now: the old logo before and the new logo after",
-      "href": "/work/conference-badges-branding",
-      "width": 2400,
-      "height": 1110,
-      "caption": "Conference Badges branding"
+      "src": "/images/home/three-years-from-now-the-badge-scanner-app-logo-rebrand-before-after.png",
+      "alt": "The Badge Scanner app logo before and after its rebrand by Three Years From Now. The old monochrome badge icon on the left, the new colour QR-code logo on the right.",
+      "href": "/work/the-badge-scanner-app",
+      "width": 1676,
+      "height": 849,
+      "caption": "The Badge Scanner app"
     },
-    "subline2": "We're a design-based growth studio that makes them match."
+    "subline2": ""
   },
   "made": {
     "label": "What we've made",
